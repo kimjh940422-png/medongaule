@@ -1,0 +1,197 @@
+@charset "utf-8";
+
+.news {
+  width: 77.75rem;
+  margin: 14.37rem auto;
+}
+.news .newsArea {
+  width: 100%;
+}
+
+.news .newsArea h2 {
+  font-size: 3.25rem;
+  padding-bottom: 5rem;
+  text-align: center;
+  border-bottom: 1px solid var(--black);
+}
+
+.news .newsArea .newsList {
+  margin-bottom: 5.31rem;
+}
+
+.news .newsArea .newsList > li > a {
+  display: block;
+  width: 100%;
+  padding: 2.25rem 0;
+  font-size: 1.31rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 3.75rem;
+}
+
+.news .newsArea .newsList > li > a .number {
+  width: 3.87rem;
+  text-align: center;
+}
+
+.news .newsArea .newsList > li > a .newsText {
+  width: 71%;
+  white-space: nowrap; /* 한 줄로 텍스트를 표시 */
+  overflow: hidden; /* 넘친 텍스트 숨기기 */
+  text-overflow: ellipsis; /* 넘친 텍스트를 '...'로 표시 */
+}
+.news .newsArea .newsList time {
+  width: 10%;
+  font-size: 1.12rem;
+  text-align: end;
+}
+
+.news .newsArea .newsList li::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: block;
+  width: 77.75rem;
+  height: 1px;
+  background: var(--black);
+  opacity: 0.2;
+  transition: all 0.3s;
+}
+
+.news .newsArea .newsList li:hover::after {
+  opacity: 1;
+  height: 2px;
+}
+.news .newsArea .newsList li a > span > svg {
+  width: 1.25rem;
+  vertical-align: middle;
+}
+
+.news .newsArea .pageBtn {
+  display: block;
+  width: 100%;
+  margin: 0 auto;
+  font-weight: 600;
+  text-align: center;
+}
+.news .newsArea .pageBtn > span {
+  width: 0.93rem;
+  position: relative;
+  display: inline-block;
+}
+.news .newsArea .pageBtn > span::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  right: 0;
+  display: inline-block;
+  background: var(--black);
+  width: 100%;
+  height: 2px;
+}
+
+/* ==========노트북 반응형============= */
+@media screen and (max-width: 1023px) {
+  .news {
+    width: 58.93rem;
+    margin: 11.87rem auto 7.5rem;
+  }
+
+  .news .newsArea h2 {
+    font-size: 2.75rem;
+    padding-bottom: 3.75rem;
+  }
+
+  .news .newsArea .newsList > li > a {
+    padding: 2rem 0;
+    font-size: 1.25rem;
+    font-weight: 600;
+    gap: 1.87rem;
+  }
+
+  .news .newsArea .newsList > li > a .newsText {
+    width: 76%;
+  }
+  .news .newsArea .newsList time {
+    width: 11%;
+    font-size: 1.06rem;
+  }
+
+  .news .newsArea .newsList li::after {
+    width: 58.93rem;
+  }
+
+  .news .newsArea .newsList li:hover::after {
+    opacity: 0.2;
+    height: 1px;
+  }
+}
+/* ==========태블릿 반응형============= */
+@media screen and (max-width: 860px) {
+  .news {
+    width: 49.56rem;
+    margin: 11.87rem auto 7rem;
+  }
+  .news .newsArea h2 {
+    font-size: 3.12rem;
+  }
+  .news .newsArea .newsList > li > a {
+    padding: 1.43rem 0;
+    flex-wrap: wrap;
+    gap: 0;
+  }
+  .news .newsArea .newsList > li > a .number {
+    display: none;
+  }
+  .news .newsList > li > a span {
+    width: 4rem;
+    margin-bottom: 0.93rem;
+  }
+  .news .newsArea .newsList > li > a .newsText {
+    display: block;
+    width: 80%;
+    margin-bottom: 0.93rem;
+  }
+  .news .newsArea .newsList time {
+    display: block;
+    width: 100%;
+    font-size: 1rem;
+    color: var(--deep-gray);
+    text-align: left;
+  }
+
+  .news .newsArea .newsList li::after {
+    width: 49.56rem;
+  }
+}
+/* ==========태블릿 반응형============= */
+@media screen and (max-width: 540px) {
+  .news {
+    width: 30.31rem;
+    margin: 13.12rem auto 8.68rem;
+  }
+  .news .newsArea h2 {
+    font-size: 3.5rem;
+  }
+  .news .newsArea .newsList > li > a {
+    padding: 1.75rem 0;
+    font-size: 1.43rem;
+  }
+  .news .newsList > li > a span {
+    width: 5rem;
+    margin-bottom: 0.93rem;
+  }
+  .news .newsArea .newsList time {
+    font-size: 1.25rem;
+  }
+
+  .news .newsArea .newsList li::after {
+    width: 30.31rem;
+  }
+  .news .newsArea .pageBtn {
+  font-size: 1.43rem;
+    }
+}

@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>걸어온 길 | 메덩골정원</title>
+    <!-- favicon -->
+    <link rel="icon" href="img/favicon-32x32.png" type="image/png" />
+
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/history.css" />
+
+    <!-- pretendard font-->
+    <link
+      rel="stylesheet"
+      as="style"
+      crossorigin
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css"
+    />
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- fontawesome kit -->
+    <script
+      src="https://kit.fontawesome.com/8067ba994d.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/jquery-ui.min.js"></script>
+  </head>
+
+  <body>
+        <header>
+        <div class="inner01">
+            <h1>
+                <a href="../index.html">
+                    <span class="blind">logo</span>
+                </a>
+            </h1>
+            <nav>
+                <div class="menuBtn">
+                    <a href="">
+                        <div class="menuBar">
+                            <span class="menuBar01"></span>
+                            <span class="menuBar02"></span>
+                        </div>
+                        <span class="menuText">메뉴</span>
+                    </a>
+                </div>
+                <div class="nav_util">
+                    <a href="../login.html"><span>로그인</span></a>
+                    <a href="#"><span>EN</span></a>
+                    <a href="#" class="reser"><span>예약하기</span></a>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- /header -->
+
+    <nav class="totalMenu">
+        <div class="inner01">
+            <ul>
+                <li class="gnb1">
+                    <a href="about.html">소개</a>
+                    <ul>
+                        <li><a href="about.html">메덩골정원</a></li>
+                        <li><a href="history.html">걸어온 길</a></li>
+                        <li><a href="people.html">함께한 사람들</a></li>
+                        <li><a href="sustainability.html">지속가능성</a></li>
+                    </ul>
+                </li>
+                <li class="gnb2">
+                    <a href="../garden/hanguk-garden.html">정원</a>
+                    <ul>
+                        <li><a href="../garden/hanguk-garden.html">한국정원</a></li>
+                    </ul>
+                </li>
+                <li class="gnb3">
+                    <a href="../construct/seongok-seowon.html">건축물</a>
+                    <ul>
+                        <li><a href="../construct/seongok-seowon.html">선곡서원</a></li>
+                        <li><a href="../construct/visitor-center.html">디오니소스</a></li>
+                        <li><a href="../construct/pezo-restaurant.html">위버하우스</a></li>
+                    </ul>
+                </li>
+                <li class="gnb4">
+                    <a href="../board/notice.html">새소식</a>
+                    <ul>
+                        <li><a href="../board/notice.html">공지</a></li>
+                        <li><a href="../board/news.html">언론뉴스</a></li>
+                        <li><a href="../board/scenery.html">메덩골 풍경</a></li>
+                    </ul>
+                </li>
+                <li class="gnb5">
+                    <a href="../manual/visitor-guide.html">이용안내</a>
+                    <ul>
+                        <li><a href="../manual/visitor-guide.html">관람안내</a></li>
+                        <li><a href="../manual/faq.html">자주묻는 질문</a></li>
+                        <li><a href="../manual/location.html">오시는 길</a></li>
+                        <li><a href="../manual/local-attractions.html">주변 볼거리</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <div id="menuFooter" class="inner01">
+                <div class="m_nav_util">
+                    <a href="../login.html"><span>로그인</span></a>
+                    <a href="#" class="reser"><span>예약하기</span></a>
+                    <a href="#"><span>EN</span></a>
+                </div>
+                <p>경기도 양평군 양동면 메덩골길1 / OPEN. 10:00AM - 06:00PM</p>
+                <a href="https://www.instagram.com/medongaule/" target="_blank"><img src="img/ico_insta.svg" alt="인스타그램"></a>
+            </div>
+        </div>
+    </nav>
+    <div class="dim"></div>
+    <!-- /totalMenu -->
+
+    <div class="modalReserve">
+      <div class="modalReserveBox">
+        <strong>
+          로그인 상태가 아닙니다.<br />비회원으로 예약하기를 진행하시겠어요?
+        </strong>
+        <p>
+          아직 메덩골정원 회원이 아니신가요?<br />회원가입 후 다양한 혜택을
+          받아보세요.
+        </p>
+        <div class="modalBtn">
+          <a href="../reservation/auth.html" class="nonMember"
+            ><span>비회원 예약</span></a
+          >
+          <a href="../login.html" class="btn"><span>로그인 하기</span></a>
+        </div>
+      </div>
+    </div>
+    <!-- /modalReserve -->
+
+    <div id="wrap">
+      <div class="inner01">
+        <div class="histotyWork">
+          <h2>걸어온 길</h2>
+          <p>세상에 없던 정원을 만들기 위한 메덩골정원의 치열한 여정</p>
+          <figure>
+            <img src="img/img_history.jpg" alt="걸어온 길" />
+          </figure>
+        </div>
+      </div>
+      <div class="scrollArea">
+        <div class="inner02">
+          <div class="fixedArea">
+            <div class="fixedLeft fixed01">
+              <p>2012 - 2016</p>
+              <h3>세상에 없던<br />월드클래스 정원을<br />향한 새로운 도약</h3>
+            </div>
+            <div class="fixedLeft fixed02">
+              <p>2017 - 2022</p>
+              <h3>
+                메덩골정원을 위한<br />세계 최고 전문가들의<br />열정과 헌신
+              </h3>
+            </div>
+            <div class="fixedLeft fixed03">
+              <p>2023 - 현재</p>
+              <h3>메덩골정원의<br />시작 그리고 성장을<br />위한 도전</h3>
+            </div>
+          </div>
+          <ul class="scrollRight">
+            <li>
+              2012
+              <ul>
+                <li>
+                  <span data-img="img/img_history01.jpg">정원 프로젝트 기획 시작</span>
+                  <img src="img/icon_photo.svg" alt="사진" />
+                </li>
+              </ul>
+            </li>
+            <li>
+              2013
+              <ul>
+                <li>국내외 정원/꽃/나무 연구조사</li>
+              </ul>
+            </li>
+            <li>
+              2016
+              <ul>
+                <li>
+                  <span data-img="img/img_history02.jpg">경기도 양평군 양동면 부지 매입</span>
+                  <img src="img/icon_photo.svg" alt="사진" />
+                </li>
+              </ul>
+            </li>
+            <li>
+              2017
+              <ul>
+                <li>
+                  <span data-img="img/img_history03.jpg">한국정원 디자인 기획</span>
+                  <img src="img/icon_photo.svg" alt="사진" />
+                </li>
+                <li>
+                  <span data-img="img/img_history04.jpg">시건축 정원 기획 자문 계약</span>
+                  <img src="img/icon_photo.svg" alt="사진" />
+                </li>
+              </ul>
+            </li>
+            <li>
+              2018
+              <ul>
+                <li>
+                  <span data-img="img/img_history05.jpg">현대정원 디자인 기획</span>
+                  <img src="img/icon_photo.svg" alt="사진" />
+                </li>
+                <li>프랑스 세리쿠르 정원과 정원디자인 계약</li>
+                <li>
+                  <span data-img="img/img_history06.jpg">건축사무소 이로재(건축가 승효상) 건축설계</span>
+                  <img src="img/icon_photo.svg" alt="사진" />
+                </li>
+              </ul>
+            </li>
+            <li>
+              2019
+              <ul>
+                <li>
+                  <span data-img="img/img_history07.jpg">건축사무소 Pezo von Ellrichshausen 건축설계/디자인 계약</span>
+                  <img src="img/icon_photo.svg" alt="사진" />
+                </li>
+                <li>동심원(안계동 대표) 조경설계 계약</li>
+                <li>메덩골정원 명칭 확정</li>
+              </ul>
+            </li>
+            <li>
+              2021
+              <ul>
+                <li>
+                  <span data-img="img/img_history08.jpg">건축사무소 Ensamble Studio 건축설계/디자인 계약</span>
+                  <img src="img/icon_photo.svg" alt="사진" />
+                </li>
+                <li>
+                  <span data-img="img/img_history09.jpg">디자인린(이재연 대표) 정원 실시설계/조경 계약</span>
+                  <img src="img/icon_photo.svg" alt="사진" />
+                </li>
+                <li>
+                  <span data-img="img/img_history10.jpg">정우조경(이시희 대표) 조경 계약</span>
+                  <img src="img/icon_photo.svg" alt="사진" />
+                </li>
+              </ul>
+            </li>
+            <li>
+              2022
+              <ul>
+                <li>휘성(이성구 대표) 한식건물 공사계약</li>
+                <li>
+                  <span data-img="img/img_history11.jpg">영국 RHS Garden Wisley 출신 Sabatino Urzo 헤드가드너로 영입</span>
+                  <img src="img/icon_photo.svg" alt="사진" />
+                </li>
+              </ul>
+            </li>
+            <li>
+              2023
+              <ul>
+                <li>
+                  <span data-img="img/img_history12.jpg">Pezo von Ellrichshausen BI 디자인</span>
+                  <img src="img/icon_photo.svg" alt="사진" />
+                </li>
+                <li>
+                  <span data-img="img/img_history13.jpg">Pezo von Ellrichshausen, Ensamble Studio의 Antón García-Abril 서울도시건축비엔날레 참여</span>
+                    <img src="img/icon_photo.svg" alt="사진" />
+                </li>
+              </ul>
+            </li>
+            <li>
+              2025
+              <ul>
+                <li>
+                  <span data-img="img/img_history14.jpg">한국정원 개관 예정</span>
+                  <img src="img/icon_photo.svg" alt="사진" />
+                </li>
+              </ul>
+            </li>
+            <li>
+              2026
+              <ul>
+                <li>
+                  <span data-img="img/img_history15.jpg">현대정원 개관 예정</span>
+                  <img src="img/icon_photo.svg" alt="사진" />
+                </li>
+              </ul>
+            </li>
+          </ul>
+          <div class="imgInner">
+            <img src="" alt="" />
+          </div>
+        </div>
+      </div>
+      <div class="scrollArea_m">
+        <div class="inner02">
+          <div class="fixedLeft_m">
+            <p>2012 - 2016</p>
+            <h3>세상에 없던<br />월드클래스 정원을<br />향한 새로운 도약</h3>
+          </div>
+          <div class="scrollRight_m">
+            <h4>2012</h4>
+            <ul>
+              <li>
+                <span>정원 프로젝트 기획 시작</span>
+                <img src="img/img_history01.jpg" alt="정원 프로젝트 기획 시작" />
+              </li>
+            </ul>
+          </div>
+          <div class="scrollRight_m">
+            <h4>2013</h4>
+            <ul>
+              <li>
+                <span>국내외 정원/꽃/나무 연구조사</span>
+              </li>
+            </ul>
+          </div>
+          <div class="scrollRight_m">
+            <h4>2016</h4>
+            <ul>
+              <li>
+                <span>경기도 양평군 양동면 부지 매입</span>
+                <img src="img/img_history02.jpg" alt="경기도 양평군 양동면 부지 매입" />
+              </li>
+            </ul>
+          </div>
+          <div class="fixedLeft_m">
+            <p>2017 - 2022</p>
+            <h3>
+              메덩골정원을 위한<br />세계 최고 전문가들의<br />열정과 헌신
+            </h3>
+          </div>
+          <div class="scrollRight_m">
+            <h4>2017</h4>
+            <ul>
+              <li>
+                <span>한국정원 디자인 기획</span>
+                <img src="img/img_history03.jpg" alt="한국정원 디자인 기획" />
+              </li>
+              <li>
+                <span>시건축 정원 기획 자문 계약</span>
+                <img src="img/img_history04.jpg" alt="시건축 정원 기획 자문 계약" />
+              </li>
+            </ul>
+          </div>
+          <div class="scrollRight_m">
+            <h4>2018</h4>
+            <ul>
+              <li>
+                <span>현대정원 디자인 기획</span>
+                <img src="img/img_history05.jpg" alt="현대정원 디자인 기획" />
+              </li>
+              <li>
+                <span>프랑스 세리쿠르 정원과 정원디자인 계약</span>
+              </li>
+              <li>
+                <span>건축사무소 이로재(건축가 승효상) 건축설계</span>
+                <img src="img/img_history06.jpg" alt="이로재(건축가 승효상)" />
+              </li>
+            </ul>
+          </div>
+          <div class="scrollRight_m">
+            <h4>2019</h4>
+            <ul>
+              <li>
+                <span>건축사무소 Pezo von Ellrichshausen 건축설계/디자인 계약</span>
+                <img src="img/img_history07.jpg" alt="건축사무소 Pezo von Ellrichshausen 건축설계/디자인 계약" />
+              </li>
+              <li>
+                <span>동심원(안계동 대표) 조경설계 계약</span>
+              </li>
+              <li>
+                <span>메덩골정원 명칭 확정</span>
+              </li>
+            </ul>
+          </div>
+          <div class="scrollRight_m">
+            <h4>2021</h4>
+            <ul>
+              <li>
+                <span>건축사무소 Ensamble Studio 건축설계/디자인 계약</span>
+                <img src="img/img_history08.jpg" alt="건축사무소 Ensamble Studio 건축설계/디자인 계약" />
+              </li>
+              <li>
+                <span>디자인린(이재연 대표) 정원 실시설계/조경 계약</span>
+                <img src="img/img_history09.jpg" alt="디자인린(이재연 대표)" />
+              </li>
+              <li>
+                <span>정우조경(이시희 대표) 조경 계약</span>
+                <img src="img/img_history10.jpg" alt="정우조경(이시희 대표)" />
+              </li>
+            </ul>
+          </div>
+          <div class="scrollRight_m">
+            <h4>2022</h4>
+            <ul>
+              <li>
+                <span>휘성(이성구 대표) 한식건물 공사계약</span>
+              </li>
+              <li>
+                <span>영국 RHS Garden Wisley 출신 Sabatino Urzo 헤드가드너로 영입</span>
+                <img src="img/img_history11.jpg" alt="Sabatino Urzo" />
+              </li>
+            </ul>
+          </div>
+          <div class="fixedLeft_m">
+            <p>2023 - 현재</p>
+            <h3>
+              메덩골정원의<br />시작 그리고 성장을<br />위한 도전
+            </h3>
+          </div>
+          <div class="scrollRight_m">
+            <h4>2023</h4>
+            <ul>
+              <li>
+                <span>Pezo von Ellrichshausen BI 디자인</span>
+                <img src="img/img_history12.jpg" alt="Pezo von Ellrichshausen BI 디자인" />
+              </li>
+              <li>
+                <span>Pezo von Ellrichshausen, Ensamble Studio의 Antón García-Abril<br>서울도시건축비엔날레 참여</span>
+                <img src="img/img_history13.jpg" alt="Pezo von Ellrichshausen, Ensamble Studio의 Antón García-Abril 서울도시건축비엔날레 참여" />
+              </li>
+            </ul>
+          </div>
+          <div class="scrollRight_m">
+            <h4>2025</h4>
+            <ul>
+              <li>
+                <span>한국정원 개관 예정</span>
+                <img src="img/img_history14.jpg" alt="한국정원 개관 예정" />
+              </li>
+            </ul>
+          </div>
+          <div class="scrollRight_m">
+            <h4>2026</h4>
+            <ul>
+              <li>
+                <span>현대정원 개관 예정</span>
+                <img src="img/img_history15.jpg" alt="현대정원 개관 예정" />
+              </li>
+            </ul>
+          </div>
+          <div class="imgInner">
+            <img src="" alt="" />
+          </div>
+        </div>
+      </div>
+
+      <a href="#" class="reser">
+            <figure><img src="img/m_icon_reser.svg" alt="예약하기"></figure>
+            <span>예약</span>
+        </a>
+    </div>
+
+    <footer>
+        <div class="inner01">
+            <div class="footerMain">
+                <a href="" class="btn reser"><span>예약하기</span></a>
+                <figure>
+                    <img src="img/footer-float-01.png" class="defaultImg" alt="">
+                    <img src="img/footer-float-02.png" class="hoverImg" alt="">
+                </figure>
+                <div class="mainText">
+                    <img src="img/img_logo_w.svg" class="footerLogo" alt="">
+                </div>
+            </div>
+            <div class="ftContact">
+                <div class="footerTop">
+                    <ul class="footerNav">
+                        <li><a href="about.html">소개</a></li>
+                        <li><a href="../garden/hanguk-garden.html">정원</a></li>
+                        <li><a href="../construct/seongok-seowon.html">건축물</a></li>
+                        <li><a href="../reservation/auth.html">예매</a></li>
+                        <li><a href="../board/notice.html">새소식</a></li>
+                        <li><a href="../manual/visitor-guide.html">이용안내</a></li>
+                    </ul>
+                    <a href="https://www.instagram.com/medongaule/" target="_blank" class="sns"><span>인스타그램</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="m16 8.4l-8.9 8.9q-.275.275-.7.275t-.7-.275t-.275-.7t.275-.7L14.6 7H7q-.425 0-.712-.288T6 6t.288-.712T7 5h10q.425 0 .713.288T18 6v10q0 .425-.288.713T17 17t-.712-.288T16 16z" />
+                        </svg></a>
+                </div>
+                <div>
+                    <ul class="leftTop">
+                        <li>사업자명 : 유한회사 엠데일</li>
+                        <li>대표자명 : 류재용</li>
+                        <li>사업자주소 : 경기도 양평군 양동면 메덩골길 43</li>
+                        <li>사업자등록번호 : 687-88-02161</li>
+                        <li>통신판매번호 : 제2025-경기양평-0709호</li>
+                        <li>유선번호 :<a href="tel:0317711700"> 031-771-1700</a></li>
+                    </ul>
+                    <ul class="rightTop">
+                        <li><a href="../terms-of-service.html">서비스 이용약관</a></li>
+                        <li><a href="../privacy-policy.html">개인정보처리방침</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <span class="leftBottom">© 2024 Médongaule. All Rights Reserved.</span>
+                    <span class="rightBottom">
+                        <p class="jt-typo--17">Weather and air quality data from KMA and Korea Environment
+                            Corporation.</p>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/common.js"></script>
+    <script src="js/histoty.js"></script>
+  </body>
+</html>

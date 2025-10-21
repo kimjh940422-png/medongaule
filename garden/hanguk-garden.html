@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>한국정원 | 메덩골정원</title>
+    <!-- favicon -->
+    <link rel="icon" href="img/favicon-32x32.png" type="image/png" />
+
+    <!-- Link Swiper's CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/garden.css" />
+
+    <!-- pretendard font-->
+    <link
+      rel="stylesheet"
+      as="style"
+      crossorigin
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css"
+    />
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- fontawesome kit -->
+    <script
+      src="https://kit.fontawesome.com/8067ba994d.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/jquery-ui.min.js"></script>
+  </head>
+
+  <body>
+        <header>
+        <div class="inner01">
+            <h1>
+                <a href="../index.html">
+                    <span class="blind">logo</span>
+                </a>
+            </h1>
+            <nav>
+                <div class="menuBtn">
+                    <a href="">
+                        <div class="menuBar">
+                            <span class="menuBar01"></span>
+                            <span class="menuBar02"></span>
+                        </div>
+                        <span class="menuText">메뉴</span>
+                    </a>
+                </div>
+                <div class="nav_util">
+                    <a href="../login.html"><span>로그인</span></a>
+                    <a href="#"><span>EN</span></a>
+                    <a href="#" class="reser"><span>예약하기</span></a>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- /header -->
+
+    <nav class="totalMenu">
+        <div class="inner01">
+            <ul>
+                <li class="gnb1">
+                    <a href="../introduce/about.html">소개</a>
+                    <ul>
+                        <li><a href="../introduce/about.html">메덩골정원</a></li>
+                        <li><a href="../introduce/history.html">걸어온 길</a></li>
+                        <li><a href="../introduce/people.html">함께한 사람들</a></li>
+                        <li><a href="../introduce/sustainability.html">지속가능성</a></li>
+                    </ul>
+                </li>
+                <li class="gnb2">
+                    <a href="hanguk-garden.html">정원</a>
+                    <ul>
+                        <li><a href="hanguk-garden.html">한국정원</a></li>
+                    </ul>
+                </li>
+                <li class="gnb3">
+                    <a href="../construct/seongok-seowon.html">건축물</a>
+                    <ul>
+                        <li><a href="../construct/seongok-seowon.html">선곡서원</a></li>
+                        <li><a href="../construct/visitor-center.html">디오니소스</a></li>
+                        <li><a href="../construct/pezo-restaurant.html">위버하우스</a></li>
+                    </ul>
+                </li>
+                <li class="gnb4">
+                    <a href="../board/notice.html">새소식</a>
+                    <ul>
+                        <li><a href="../board/notice.html">공지</a></li>
+                        <li><a href="../board/news.html">언론뉴스</a></li>
+                        <li><a href="../board/scenery.html">메덩골 풍경</a></li>
+                    </ul>
+                </li>
+                <li class="gnb5">
+                    <a href="../manual/visitor-guide.html">이용안내</a>
+                    <ul>
+                        <li><a href="../manual/visitor-guide.html">관람안내</a></li>
+                        <li><a href="../manual/faq.html">자주묻는 질문</a></li>
+                        <li><a href="../manual/location.html">오시는 길</a></li>
+                        <li><a href="../manual/local-attractions.html">주변 볼거리</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <div id="menuFooter" class="inner01">
+                <div class="m_nav_util">
+                    <a href="../login.html"><span>로그인</span></a>
+                    <a href="#" class="reser"><span>예약하기</span></a>
+                    <a href="#"><span>EN</span></a>
+                </div>
+                <p>경기도 양평군 양동면 메덩골길1 / OPEN. 10:00AM - 06:00PM</p>
+                <a href="https://www.instagram.com/medongaule/" target="_blank"><img src="img/ico_insta.svg" alt="인스타그램"></a>
+            </div>
+        </div>
+    </nav>
+    <div class="dim"></div>
+    <!-- /totalMenu -->
+
+    <div class="modalReserve">
+      <div class="modalReserveBox">
+        <strong>
+          로그인 상태가 아닙니다.<br />비회원으로 예약하기를 진행하시겠어요?
+        </strong>
+        <p>
+          아직 메덩골정원 회원이 아니신가요?<br />회원가입 후 다양한 혜택을
+          받아보세요.
+        </p>
+        <div class="modalBtn">
+          <a href="../reservation/auth.html" class="nonMember"
+            ><span>비회원 예약</span></a
+          >
+          <a href="../login.html" class="btn"><span>로그인 하기</span></a>
+        </div>
+      </div>
+    </div>
+    <!-- /modalReserve -->
+
+    <div id="wrap">
+      <div class="inner01">
+        <div class="gardenArea">
+          <h2>한국정원</h2>
+          <p>한국인의 미학과 정신, 철학이 담겨 있는 아름다운 공간</p>
+          <div class="swiper gardenSwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img src="img/img_gardenBg01.jpg" alt="" />
+              </div>
+              <div class="swiper-slide">
+                <img src="img/img_gardenBg02.jpg" alt="" />
+              </div>
+              <div class="swiper-slide">
+                <img src="img/img_gardenBg03.jpg" alt="" />
+              </div>
+              <div class="swiper-slide">
+                <img src="img/img_gardenBg04.jpg" alt="" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="gardenScroll">
+          <div class="videoBg">
+            <video muted loop autoplay playsinline>
+              <source src="img/video_gardenBg.mp4" type="video/mp4"/>
+            </video>
+            <div class="videoBg_m">
+              <video muted loop autoplay playsinline>
+                <source src="img/video_gardenBg_m.mp4" type="video/mp4"/>
+              </video>
+            </div>
+            <div class="gardenScrollText">
+              <h3>사계절에 따라 새로운 아름다움을 선사하는 정원</h3>
+              <p>
+                한국의 사계절이 가진 아름다움뿐만 아니라 꽃내음과 새소리까지 오감이
+                충족되는 경험을 할 수 있습니다.
+              </p>
+            </div>
+          </div>
+          <div class="gardenScrollImg">
+            <figure class="img01">
+              <img src="img/img_gardenScroll01.jpg" alt="" />
+            </figure>
+            <figure class="img02">
+              <img src="img/img_gardenScroll02.jpg" alt="" />
+            </figure>
+            <figure class="img03">
+              <img src="img/img_gardenScroll03.jpg" alt="" />
+            </figure>
+            <figure class="img04">
+              <img src="img/img_gardenScroll04.jpg" alt="" />
+            </figure>
+            <div class="hiddenBg"></div>
+          </div>
+        </div>
+      </div>
+      <div class="gardenTab">
+        <ul class="tabMenu">
+          <li class="tab-btn active" data-target="life">
+            <a href="">민초들의 삶</a>
+          </li>
+          <li class="tab-btn" data-target="scholar">
+            <a href="">선비들의 풍류</a>
+          </li>
+          <li class="tab-btn" data-target="mentality">
+            <a href="">한국인의 정신</a>
+          </li>
+        </ul>
+
+        <ul class="tabList">
+          <li data-group="life">
+            <p class="tabSubText">
+              한국의 기층문화를 형성하는 평범한 사람들에게 헌정하는 정원들로,
+              이원수의 ‘고향의 봄’ 동요에서
+              착안한 과수원 길에서 시작해 영화 서편제의 한 장면인 청산도 마을의
+              돌담길, 벼락 맞은 오래된 서낭당 나무,
+              마을 아낙들이 어울리던 빨래터 등 고향의 정취를 담은 정원들이
+              자리잡고 있습니다.
+            </p>
+            <!-- Swiper -->
+            <div class="swiper tabSwiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <figure>
+                    <img src="img/img_life01.jpg" alt="서낭당 나무" />
+                  </figure>
+                  <div class="tabTextBox">
+                    <strong>서낭당 나무</strong>
+                    <p>
+                      마을의 안녕을 지키고 복을 주는 수호신인 벼락맞은 회화나무
+                    </p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <figure>
+                    <img src="img/img_life02.jpg" alt="남도돌담길" />
+                  </figure>
+                  <div class="tabTextBox">
+                    <strong>남도돌담길</strong>
+                    <p>
+                      영화 서편제의 한 장면인 전남 청산도 마을 길을 본따 만든
+                      돌담길
+                    </p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <figure>
+                    <img src="img/img_life03.jpg" alt="고향의 봄" />
+                  </figure>
+                  <div class="tabTextBox">
+                    <strong>고향의 봄</strong>
+                    <p>
+                      이원수의 동요 &lt;고향의 봄&gt;을 모티브로 하는 마을
+                      뒷산의 과수원길
+                    </p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <figure><img src="img/img_life04.jpg" alt="메덩내(빨래터)" /></figure>
+                  <div class="tabTextBox">
+                    <strong>메덩내(빨래터)</strong>
+                    <p>
+                      사람이 직접 돌을 쌓고 물길을 끌어 만든 400m 길이의 계류
+                    </p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <figure>
+                    <img src="img/img_life01.jpg" alt="서낭당 나무" />
+                  </figure>
+                  <div class="tabTextBox">
+                    <strong>서낭당 나무</strong>
+                    <p>
+                      마을의 안녕을 지키고 복을 주는 수호신인 벼락맞은 회화나무
+                    </p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <figure>
+                    <img src="img/img_life02.jpg" alt="남도돌담길" />
+                  </figure>
+                  <div class="tabTextBox">
+                    <strong>남도돌담길</strong>
+                    <p>
+                      영화 서편제의 한 장면인 전남 청산도 마을 길을 본따 만든
+                      돌담길
+                    </p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <figure>
+                    <img src="img/img_life03.jpg" alt="고향의 봄" />
+                  </figure>
+                  <div class="tabTextBox">
+                    <strong>고향의 봄</strong>
+                    <p>
+                      이원수의 동요 &lt;고향의 봄&gt;을 모티브로 하는 마을
+                      뒷산의 과수원길
+                    </p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <figure><img src="img/img_life04.jpg" alt="메덩내(빨래터)" /></figure>
+                  <div class="tabTextBox">
+                    <strong>메덩내(빨래터)</strong>
+                    <p>
+                      사람이 직접 돌을 쌓고 물길을 끌어 만든 400m 길이의 계류
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-buttonPrev">
+                <i class="fa-solid fa-chevron-left"></i>
+              </div>
+              <div class="swiper-buttonNext">
+                <i class="fa-solid fa-chevron-right"></i>
+              </div>
+            </div>
+          </li>
+          <li data-group="scholar">
+            <p class="tabSubText">
+              자연을 벗삼아 풍류를 즐기던 선비들의 정원으로, 주변 풍경과
+              자연스럽게 어우러지는
+              한식 건물과 연못에 옛 선비들의 풍취가 담겨 있습니다. 메덩골
+              한국정원의 하이라이트인 재예당 마당에는
+              인상적인 물고기 바위가 놓여 있습니다.
+            </p>
+            <!-- Swiper -->
+            <div class="swiper tabSwiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <video muted autoplay loop playsinline>
+                    <source src="img/video_scholar01.mp4" type="video/mp4" />
+                  </video>
+                  <div class="tabTextBox">
+                    <strong>파청헌(把靑軒)</strong>
+                    <p>
+                      ‘푸르름을 잡는 집’이라는 의미로 여말 선초의 은사(隱士)
+                      운곡 원천석의 ‘고(苦)’라는 시에서 따온 이름
+                    </p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <figure>
+                    <img src="img/img_scholar02.jpg" alt="용반연" />
+                  </figure>
+                  <div class="tabTextBox">
+                    <strong>용반연(龍返淵)</strong>
+                    <p>
+                      조정에서 물러나 낙향한 선비들을 용에 빗대어, 용이 돌아온
+                      연못
+                    </p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <figure>
+                    <img src="img/img_scholar03.jpg" alt="재예당" />
+                  </figure>
+                  <div class="tabTextBox">
+                    <strong>재예당(載藝堂)</strong>
+                    <p>니체의 초인정신에 입각해 예술에 대한 존중을 담은 집</p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <figure><img src="img/img_scholar04.jpg" alt="청유원" /></figure>
+                  <div class="tabTextBox">
+                    <strong>청유원(淸幽苑)</strong>
+                    <p>선비의 맑고 그윽한 정신이 깃든 정원</p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <figure>
+                    <img src="img/img_scholar05.jpg" alt="고샅" />
+                  </figure>
+                  <div class="tabTextBox">
+                    <strong>고샅</strong>
+                    <p>순 우리말로 담장 사이 좁은 골목길</p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <figure>
+                    <img src="img/img_scholar06.jpg" alt="무영원" />
+                  </figure>
+                  <div class="tabTextBox">
+                    <strong>무영원(無影苑)</strong>
+                    <p>
+                      ‘그림자가 없는 정원’이란 의미로 대한민국의 기운이 우주로
+                      뻗어간다는 내용을 초현실적으로 담은 정원
+                    </p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <video muted autoplay loop playsinline>
+                    <source src="img/video_scholar07.mp4" type="video/mp4" />
+                  </video>
+                  <div class="tabTextBox">
+                    <strong>원주암</strong>
+                    <p>재예당 마당에 자리한 큰 물고기 바위</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-buttonPrev">
+                <i class="fa-solid fa-chevron-left"></i>
+              </div>
+              <div class="swiper-buttonNext">
+                <i class="fa-solid fa-chevron-right"></i>
+              </div>
+            </div>
+          </li>
+          <li data-group="mentality">
+            <p class="tabSubText">
+              한국인의 정신 기저에 영향을 준 성리학, 불교, 샤머니즘을 모티프로
+              한 정원입니다.
+              성리학의 선비정신을 서원과 돌정원에 담았고, 경주 최부잣집의 노블레스 오블리주 정신을 솔밭과 샘길로 표현하였습니다.
+              샤머니즘의 영적인 기운을 느끼며 산길을 올라가면 불교를 품은 작은 암자도 만날 수 있습니다.
+            </p>
+            <!-- Swiper -->
+            <div class="swiper tabSwiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <figure>
+                    <img src="img/img_mentality01.jpg" alt="봉상숲" />
+                  </figure>
+                  <div class="tabTextBox">
+                    <strong>봉상(鳳翔)숲</strong>
+                    <p>
+                      유생들이 서원에서 수학하여 큰 인재가 되면 봉황이 되어 가을에 노란 깃털을 떨어트리며 하늘로 올라간다는 전설이 담긴 은행나무 숲
+                    </p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <figure>
+                    <img src="img/img_mentality02.jpg" alt="경외암" />
+                  </figure>
+                  <div class="tabTextBox">
+                    <strong>경외암(逕外庵)</strong>
+                    <p>이 세상 밖에 있는 암자라는 의미로 운곡선생의 싯구 '꽃길 밖에는 눈발이 흩날리고'에서 따온 이름</p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <figure><img src="img/img_mentality03.jpg" alt="선곡서원" /></figure>
+                  <div class="tabTextBox">
+                    <strong>선곡서원</strong>
+                    <p>안동의 병산서원을 현대적으로 재해석한 건물로 선화(旋花 메꽃의 한자 이름)가 피어 있는 골짜기, 즉 메덩골에 있는 서원</p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <figure>
+                    <img src="img/img_mentality04.jpg" alt="경주솔밭" />
+                  </figure>
+                  <div class="tabTextBox">
+                    <strong>경주솔밭</strong>
+                    <p>선비의 절개와 경주 최부잣집의 정신을 상징하는 소나무 숲</p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <figure>
+                    <img src="img/img_mentality01.jpg" alt="봉상숲" />
+                  </figure>
+                  <div class="tabTextBox">
+                    <strong>봉상(鳳翔)숲</strong>
+                    <p>
+                      유생들이 서원에서 수학하여 큰 인재가 되면 봉황이 되어 가을에 노란 깃털을 떨어트리며 하늘로 올라간다는 전설이 담긴 은행나무 숲
+                    </p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <figure>
+                    <img src="img/img_mentality02.jpg" alt="경외암" />
+                  </figure>
+                  <div class="tabTextBox">
+                    <strong>경외암(逕外庵)</strong>
+                    <p>이 세상 밖에 있는 암자라는 의미로 운곡선생의 싯구 '꽃길 밖에는 눈발이 흩날리고'에서 따온 이름</p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <figure><img src="img/img_mentality03.jpg" alt="선곡서원" /></figure>
+                  <div class="tabTextBox">
+                    <strong>선곡서원</strong>
+                    <p>안동의 병산서원을 현대적으로 재해석한 건물로 선화(旋花 메꽃의 한자 이름)가 피어 있는 골짜기, 즉 메덩골에 있는 서원</p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <figure>
+                    <img src="img/img_mentality04.jpg" alt="경주솔밭" />
+                  </figure>
+                  <div class="tabTextBox">
+                    <strong>경주솔밭</strong>
+                    <p>선비의 절개와 경주 최부잣집의 정신을 상징하는 소나무 숲</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-buttonPrev">
+                <i class="fa-solid fa-chevron-left"></i>
+              </div>
+              <div class="swiper-buttonNext">
+                <i class="fa-solid fa-chevron-right"></i>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+      
+      <a href="#" class="reser">
+        <figure><img src="img/m_icon_reser.svg" alt="예약하기"></figure>
+        <span>예약</span>
+      </a>
+    </div>
+
+    <footer>
+        <div class="inner01">
+            <div class="footerMain">
+                <a href="" class="btn reser"><span>예약하기</span></a>
+                <figure>
+                    <img src="img/footer-float-01.png" class="defaultImg" alt="">
+                    <img src="img/footer-float-02.png" class="hoverImg" alt="">
+                </figure>
+                <div class="mainText">
+                    <img src="img/img_logo_w.svg" class="footerLogo" alt="">
+                </div>
+            </div>
+            <div class="ftContact">
+                <div class="footerTop">
+                    <ul class="footerNav">
+                        <li><a href="../introduce/about.html">소개</a></li>
+                        <li><a href="../garden/hanguk-garden.html">정원</a></li>
+                        <li><a href="../construct/seongok-seowon.html">건축물</a></li>
+                        <li><a href="../reservation/auth.html">예매</a></li>
+                        <li><a href="../board/notice.html">새소식</a></li>
+                        <li><a href="../manual/visitor-guide.html">이용안내</a></li>
+                    </ul>
+                    <a href="https://www.instagram.com/medongaule/" target="_blank" class="sns"><span>인스타그램</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="m16 8.4l-8.9 8.9q-.275.275-.7.275t-.7-.275t-.275-.7t.275-.7L14.6 7H7q-.425 0-.712-.288T6 6t.288-.712T7 5h10q.425 0 .713.288T18 6v10q0 .425-.288.713T17 17t-.712-.288T16 16z" />
+                        </svg></a>
+                </div>
+                <div>
+                    <ul class="leftTop">
+                        <li>사업자명 : 유한회사 엠데일</li>
+                        <li>대표자명 : 류재용</li>
+                        <li>사업자주소 : 경기도 양평군 양동면 메덩골길 43</li>
+                        <li>사업자등록번호 : 687-88-02161</li>
+                        <li>통신판매번호 : 제2025-경기양평-0709호</li>
+                        <li>유선번호 :<a href="tel:0317711700"> 031-771-1700</a></li>
+                    </ul>
+                    <ul class="rightTop">
+                        <li><a href="../terms-of-service.html">서비스 이용약관</a></li>
+                        <li><a href="../privacy-policy.html">개인정보처리방침</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <span class="leftBottom">© 2024 Médongaule. All Rights Reserved.</span>
+                    <span class="rightBottom">
+                        <p class="jt-typo--17">Weather and air quality data from KMA and Korea Environment
+                            Corporation.</p>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="js/common.js"></script>
+    <script src="js/garden.js"></script>
+  </body>
+</html>

@@ -1,0 +1,530 @@
+@charset "utf-8";
+
+.gardenArea {
+  width: 100%;
+  margin: 14.37rem auto 0;
+  text-align: center;
+}
+.gardenArea h2 {
+  font-size: 4.5rem;
+  margin-bottom: 1rem;
+}
+.gardenArea > p {
+  font-size: 1.12rem;
+  font-weight: 600;
+  color: var(--dark-gray);
+  margin-bottom: 4rem;
+}
+
+/* 스크롤 영역 */
+.gardenScroll {
+  position: relative;
+}
+.gardenScroll .videoBg {
+  position: sticky;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.gardenScroll .videoBg_m {
+  display: none;
+}
+.gardenScroll .videoBg .gardenScrollText {
+  position: sticky;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+.gardenScroll .videoBg .gardenScrollText h3 {
+  width: 31.25rem;
+  line-height: 1.4;
+  color: var(--black);
+  margin-bottom: 1.25rem;
+  word-break: keep-all;
+}
+.gardenScroll .videoBg .gardenScrollText > p {
+  width: 28.12rem;
+  font-size: 1.12rem;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--dark-gray);
+  word-break: keep-all;
+}
+.gardenScroll .gardenScrollImg {
+  position: relative;
+  height: 231.25rem;
+}
+.gardenScroll .gardenScrollImg .gardenImgBox {
+  display: flex;
+  justify-content: space-between;
+}
+.gardenScroll .gardenScrollImg .img01 {
+  width: 37.75rem;
+  height: 47.18rem;
+}
+.gardenScroll .gardenScrollImg .img02 {
+  position: absolute;
+  right: 0;
+  width: 37.75rem;
+  height: 47.18rem;
+}
+.gardenScroll .gardenScrollImg .img03 {
+  position: absolute;
+  bottom: 33%;
+  width: 60.18rem;
+  height: 39.25rem;
+  z-index: 5;
+}
+.gardenScroll .gardenScrollImg .img04 {
+  position: absolute;
+  bottom: 10%;
+  right: 10%;
+  width: 29.75rem;
+  height: 29.75rem;
+  z-index: 5;
+}
+.gardenScroll .gardenScrollImg img {
+  width: 100%;
+  height: 100%;
+}
+.gardenScroll .hiddenBg {
+  position: absolute;
+  bottom: 5%;
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 1) 50%,
+    rgb(255, 255, 255) 100%
+  );
+}
+
+/* 탭메뉴 영역 */
+.gardenTab {
+  position: relative;
+  padding: 5rem 0 15rem;
+}
+.gardenTab .tabMenu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.87rem;
+  margin-bottom: 1.87rem;
+}
+.gardenTab .tabMenu li {
+  display: block;
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--gray);
+  transition: all 0.3s ease;
+}
+.gardenTab .tabMenu li:hover {
+  color: var(--black);
+}
+.gardenTab .tabMenu li.active {
+  color: var(--black);
+}
+.gardenTab .tabList {
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+}
+.gardenTab .tabList > li {
+  display: none;
+}
+
+/* active 클래스가 붙은 항목만 표시 */
+.gardenTab .tabList > li.active {
+  display: block;
+}
+.gardenTab .tabList .tabSubText {
+  width: 45.62rem;
+  font-size: 1.12rem;
+  font-weight: 500;
+  color: var(--dark-gray);
+  line-height: 1.6;
+  word-break: keep-all;
+  margin: 0 auto 5rem;
+}
+
+.tabSwiper .swiper-slide figure,
+.tabSwiper .swiper-slide video {
+  width: 79rem;
+  height: 45rem;
+  margin-bottom: 1.87rem;
+}
+.tabSwiper .swiper-slide figure img,
+.tabSwiper .swiper-slide video source {
+  width: 100%;
+  height: 100%;
+}
+.tabSwiper .tabTextBox {
+  text-align: left;
+}
+.tabSwiper .tabTextBox > strong {
+  display: block;
+  font-size: 1.31rem;
+  font-weight: 600;
+  margin-bottom: 0.62rem;
+}
+.tabSwiper .tabTextBox > p {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--dark-gray);
+}
+
+/* 스와이퍼 네비게이션 */
+.tabSwiper .swiper-slide {
+  position: relative;
+  transition: all 0.3s ease;
+  opacity: 0.5;
+}
+.tabSwiper .swiper-slide-active {
+  opacity: 1;
+}
+
+.swiper-buttonNext,
+.swiper-buttonPrev {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: var(--white);
+  width: 4rem;
+  height: 4rem;
+  display: inline-block;
+  font-size: 1.25rem;
+  line-height: 4rem;
+  border-radius: 50%;
+  opacity: 0.5;
+  transition: all 0.3s ease;
+  z-index: 100;
+}
+.swiper-buttonNext {
+  right: 10%;
+}
+.swiper-buttonPrev {
+  left: 10%;
+}
+.swiper-buttonNext:hover,
+.swiper-buttonPrev:hover {
+  opacity: 1;
+}
+
+/* ==========노트북 반응형============= */
+@media screen and (max-width: 1023px) {
+  .gardenArea {
+    margin: 11.87rem auto 0;
+  }
+  .gardenArea h2 {
+    font-size: 3.5rem;
+    margin-bottom: 0.93rem;
+  }
+  .gardenArea > p {
+    font-size: 1.06rem;
+  }
+
+  .gardenSwiper img {
+    width: 58.93rem;
+    height: 47.5rem;
+    object-fit: cover;
+  }
+
+  /* 스크롤 영역 */
+  .gardenScroll .videoBg video {
+    width: 100%;
+    height: 19.62rem;
+  }
+  .gardenScroll .videoBg .gardenScrollText h3 {
+    width: 25rem;
+    font-size: 2.25rem;
+  }
+  .gardenScroll .videoBg .gardenScrollText > p {
+    font-size: 1.06rem;
+  }
+  .gardenScroll .gardenScrollImg {
+    height: 150rem;
+  }
+  .gardenScroll .gardenScrollImg .img01 {
+    width: 20.31rem;
+    height: 25.37rem;
+    margin-bottom: 5rem;
+  }
+  .gardenScroll .gardenScrollImg .img02 {
+    width: 20.31rem;
+    height: 25.37rem;
+  }
+  .gardenScroll .gardenScrollImg .img03 {
+    bottom: 33%;
+    width: 32.37rem;
+    height: 21.12rem;
+  }
+  .gardenScroll .gardenScrollImg .img04 {
+    bottom: 8%;
+    right: 7%;
+    width: 16rem;
+    height: 16rem;
+  }
+  .gardenScroll .gardenScrollImg img {
+    width: 100%;
+    height: 100%;
+  }
+  .gardenScroll .hiddenBg {
+    bottom: 10%;
+    height: 50rem;
+  }
+
+  /* 탭메뉴 영역 */
+  .gardenTab {
+    padding: 2.5rem 0 7.5rem;
+  }
+  .gardenTab .tabMenu {
+    gap: 1.56rem;
+  }
+  .gardenTab .tabMenu li {
+    font-size: 1.75rem;
+  }
+  .gardenTab .tabList > li {
+    display: none;
+  }
+
+  .gardenTab .tabList .tabSubText {
+    width: 43.12rem;
+    font-size: 1.06rem;
+    line-height: 1.5;
+  }
+
+  .tabSwiper .swiper-slide figure,
+  .tabSwiper .swiper-slide video {
+    width: 43.12rem;
+    height: auto;
+  }
+
+  .swiper-buttonNext,
+  .swiper-buttonPrev {
+    display: none;
+  }
+  .swiper-buttonNext {
+    right: 10%;
+  }
+  .swiper-buttonPrev {
+    left: 10%;
+  }
+  .swiper-buttonNext:hover,
+  .swiper-buttonPrev:hover {
+    opacity: 1;
+  }
+}
+
+/* ==========태블릿 반응형============= */
+@media screen and (max-width: 860px) {
+  .gardenArea {
+    margin: 11.87rem auto 0;
+  }
+  .gardenArea h2 {
+    font-size: 3.93rem;
+  }
+  .gardenArea > p {
+    font-size: 1.25rem;
+  }
+
+  .gardenSwiper img {
+    width: 49.56rem;
+    height: 53.25rem;
+  }
+
+  /* 스크롤 영역 */
+  .gardenScroll {
+    margin: 0 auto;
+  }
+  .gardenScroll .videoBg video {
+    width: 100%;
+    height: 16.5rem;
+    /* object-fit: cover; */
+  }
+  .gardenScroll .videoBg .gardenScrollText h3 {
+    font-size: 2.25rem;
+  }
+  .gardenScroll .gardenScrollImg {
+    height: 100;
+  }
+  .gardenScroll .gardenScrollImg .img01 {
+    width: 21rem;
+    height: 26.25rem;
+  }
+  .gardenScroll .gardenScrollImg .img02 {
+    width: 21rem;
+    height: 26.25rem;
+  }
+  .gardenScroll .gardenScrollImg .img03 {
+    bottom: 32%;
+    width: 33.62rem;
+    height: 21.93rem;
+  }
+  .gardenScroll .gardenScrollImg .img04 {
+    right: 0;
+    width: 21rem;
+    height: 21rem;
+  }
+
+  /* 탭메뉴 영역 */
+  .gardenTab {
+    padding: 2.5rem 0 7.5rem;
+  }
+  .gardenTab .tabMenu {
+    gap: 1.56rem;
+  }
+  .gardenTab .tabMenu li {
+    font-size: 2rem;
+  }
+  .gardenTab .tabList .tabSubText {
+    width: 50rem;
+    font-size: 1.25rem;
+  }
+
+  .tabSwiper .tabTextBox > strong {
+    font-size: 1.43rem;
+  }
+  .tabSwiper .tabTextBox > p {
+    font-size: 1.12rem;
+  }
+
+  .tabSwiper .swiper-slide figure,
+  .tabSwiper .swiper-slide video {
+    width: 36.87rem;
+    height: auto;
+    margin-bottom: 1.25rem;
+  }
+}
+
+/* ==========모바일 반응형============= */
+@media screen and (max-width: 540px) {
+  .gardenArea {
+    margin: 12.5rem auto 0;
+  }
+  .gardenArea h2 {
+    font-size: 4rem;
+  }
+  .gardenArea > p {
+    width: 25rem;
+    font-size: 1.43rem;
+    word-break: keep-all;
+    line-height: 1.5;
+    margin: 0 auto 3.12rem;
+  }
+
+  .gardenSwiper img {
+    width: 30.31rem;
+    height: 53.5rem;
+  }
+
+  /* 스크롤 영역 */
+  .gardenScroll {
+    margin: 0 auto;
+  }
+  .gardenScroll .videoBg > video {
+    display: none;
+  }
+  .gardenScroll .videoBg_m {
+    display: block;
+  }
+  .gardenScroll .videoBg_m > video {
+    width: 100%;
+    height: 23.37rem;
+  }
+  .gardenScroll .videoBg .gardenScrollText h3 {
+    width: 24.37rem;
+    font-size: 3rem;
+    line-height: 1.3;
+    word-break: keep-all;
+  }
+  .gardenScroll .videoBg .gardenScrollText > p {
+    width: 24.37rem;
+    font-size: 1.43rem;
+    line-height: 1.5;
+  }
+  .gardenScroll .gardenScrollImg {
+    height: 191.75rem;
+  }
+  .gardenScroll .gardenScrollImg .img01 {
+    width: 18.62rem;
+    height: 23.31rem;
+  }
+  .gardenScroll .gardenScrollImg .img02 {
+    top: 43.75rem;
+    width: 18.62rem;
+    height: 23.31rem;
+  }
+  .gardenScroll .gardenScrollImg .img03 {
+    bottom: 28%;
+    width: 27.43rem;
+    height: 17.93rem;
+  }
+  .gardenScroll .gardenScrollImg .img04 {
+    right: 0;
+    width: 18.62rem;
+    height: 18.62rem;
+  }
+  .gardenScroll .hiddenBg {
+    bottom: 0;
+    height: 150vh;
+  }
+
+  /* 탭메뉴 영역 */
+  .gardenTab {
+    padding: 0;
+    margin: 0 auto;
+  }
+  .gardenTab .tabMenu {
+    width: 30.31rem;
+    justify-content: space-between;
+    gap: 0;
+    margin: 0 auto 2.5rem;
+  }
+  .gardenTab .tabMenu li {
+    font-size: 1.87rem;
+  }
+  .gardenTab .tabList .tabSubText {
+    width: 30.31rem;
+    font-size: 1.43rem;
+    font-weight: 400;
+  }
+  .tabSwiper .tabTextBox {
+    width: 23.75rem;
+    text-align: center;
+    margin: 0 auto;
+  }
+  .tabSwiper .tabTextBox > strong {
+    font-size: 1.56rem;
+    margin-bottom: 1.25rem;
+  }
+  .tabSwiper .tabTextBox > p {
+    font-size: 1.31rem;
+    line-height: 1.4;
+    word-break: keep-all;
+    margin-bottom: 7rem;
+  }
+
+  .tabSwiper .swiper-slide figure,
+  .tabSwiper .swiper-slide video {
+    width: 23.75rem;
+    height: 31.25rem;
+    margin-bottom: 1.25rem;
+    object-fit: cover;
+  }
+  .tabSwiper .swiper-slide figure img,
+  .tabSwiper .swiper-slide video source {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}

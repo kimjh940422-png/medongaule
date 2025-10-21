@@ -1,0 +1,214 @@
+@charset "utf-8";
+
+#wrap > div {
+  margin: 0 auto 15rem;
+}
+#wrap > div h2 {
+  font-size: 3.25rem;
+  text-align: center;
+  margin: 15rem 0 5rem;
+}
+
+.tabMenu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.87rem;
+  font-size: 1.31rem;
+  font-weight: 500;
+  margin-bottom: 3.75rem;
+}
+.tabMenu li {
+  color: var(--gray);
+  transition: all 0.3s ease;
+}
+.tabMenu li:hover {
+  color: var(--black);
+}
+.tabMenu li a.active {
+  position: relative;
+  display: inline-block;
+  color: var(--black);
+}
+.tabMenu li a.active::after {
+  content: "";
+  position: absolute;
+  bottom: -0.18rem;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--black);
+}
+
+.faqList {
+  border-top: 1px solid var(--black);
+  border-width: 1px 0;
+  margin-bottom: 3.75rem;
+}
+.faqList .faqArea {
+  position: relative;
+  border-bottom: 1px solid var(--light-gray);
+  transition: border 0.3s ease;
+}
+.faqList .faqArea:hover::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  border-bottom: 2px solid var(--black);
+}
+.faqList .faqTitle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.faqList .faqTitle h3 {
+  position: relative;
+  font-size: 1.31rem;
+  color: var(--black);
+  padding: 2rem 0 2rem 2rem;
+}
+.faqList .faqTitle h3::before {
+  content: "Q.";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+}
+.faqList .faqTitle > img {
+  width: 1.25rem;
+  opacity: 0.5;
+}
+.faqList .panel {
+  font-size: 1.12rem;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--deep-gray);
+  padding: 0 0 2rem 2rem;
+  display: none;
+}
+.pageNav {
+  display: flex;
+  justify-content: center;
+  gap: 1.87rem;
+}
+.pageNav > a {
+  position: relative;
+  display: inline-block;
+  width: 0.93rem;
+  font-weight: 500;
+  color: var(--btn-gray);
+  transition: all 0.3s ease;
+  text-align: center;
+}
+.pageNav > a:hover {
+  color: var(--black);
+}
+.pageNav > a.active {
+  color: var(--black);
+}
+.pageNav > a.active::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--black);
+}
+.pageNav img {
+  width: 1.25rem;
+  opacity: 0.25;
+  transform: rotate(0deg);
+  transition: all 0.3s ease;
+}
+.faqTitle.active img {
+  transform: rotate(180deg);
+  opacity: 1;
+}
+.pageNav img:hover {
+  opacity: 1;
+}
+
+/* ==========노트북 반응형============= */
+@media screen and (max-width: 1023px) {
+  #wrap > div {
+    margin: 0 auto 7.5rem;
+  }
+  #wrap > div h2 {
+    font-size: 2.75rem;
+    margin: 11.87rem auto 4rem;
+  }
+  .tabMenu {
+    font-size: 1.25rem;
+    margin-bottom: 4rem;
+  }
+  .tabMenu li:hover {
+    color: var(--gray);
+  }
+
+  .faqList {
+    border-top: 1px solid var(--black);
+    border-width: 1px 0;
+    margin-bottom: 3.75rem;
+  }
+  .faqList .faqArea:hover::after {
+    border-bottom: 1px solid var(--light-gray);
+  }
+  .faqList .faqTitle h3 {
+    font-size: 1.25rem;
+  }
+  .faqList .panel {
+    font-size: 1.06rem;
+    line-height: 1.5;
+  }
+}
+/* ==========태블릿 반응형============= */
+@media screen and (max-width: 860px) {
+  #wrap > div {
+    margin: 0 auto 7rem;
+  }
+  #wrap > div h2 {
+    font-size: 3.12rem;
+  }
+  .tabMenu {
+    font-size: 1.43rem;
+    margin-bottom: 3.75rem;
+  }
+  .faqList .faqTitle h3 {
+    font-size: 1.43rem;
+  }
+  .faqList .faqTitle > img {
+  width: 1.56rem;
+  }
+  .faqList .panel {
+    font-size: 1.25rem;
+    line-height: 1.5;
+  }
+  .pageNav > a {
+  font-size: 1.12rem;
+}
+}
+/* ==========모바일 반응형============= */
+@media screen and (max-width: 540px) {
+  #wrap > div {
+    margin: 0 auto 7rem;
+  }
+  #wrap > div h2 {
+    font-size: 3.5rem;
+  }
+  .tabMenu {
+    font-size: 1.56rem;
+  }
+  .faqList .faqTitle h3 {
+    font-size: 1.56rem;
+  }
+  .faqList .panel {
+    font-size: 1.43rem;
+    font-weight: 400;
+  }
+  .pageNav > a {
+  font-size: 1.31rem;
+}
+}

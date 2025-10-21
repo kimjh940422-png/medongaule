@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>오시는 길 | 메덩골정원</title>
+    <!-- favicon -->
+    <link rel="icon" href="img/favicon-32x32.png" type="image/png" />
+
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/location.css" />
+
+    <!-- pretendard font-->
+    <link
+      rel="stylesheet"
+      as="style"
+      crossorigin
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css"
+    />
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- fontawesome kit -->
+    <script
+      src="https://kit.fontawesome.com/8067ba994d.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/jquery-ui.min.js"></script>
+  </head>
+
+  <body>
+        <header>
+        <div class="inner01">
+            <h1>
+                <a href="../index.html">
+                    <span class="blind">logo</span>
+                </a>
+            </h1>
+            <nav>
+                <div class="menuBtn">
+                    <a href="">
+                        <div class="menuBar">
+                            <span class="menuBar01"></span>
+                            <span class="menuBar02"></span>
+                        </div>
+                        <span class="menuText">메뉴</span>
+                    </a>
+                </div>
+                <div class="nav_util">
+                    <a href="../login.html"><span>로그인</span></a>
+                    <a href="#"><span>EN</span></a>
+                    <a href="#" class="reser"><span>예약하기</span></a>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- /header -->
+
+    <nav class="totalMenu">
+        <div class="inner01">
+            <ul>
+                <li class="gnb1">
+                    <a href="../introduce/about.html">소개</a>
+                    <ul>
+                        <li><a href="../introduce/about.html">메덩골정원</a></li>
+                        <li><a href="../introduce/history.html">걸어온 길</a></li>
+                        <li><a href="../introduce/people.html">함께한 사람들</a></li>
+                        <li><a href="../introduce/sustainability.html">지속가능성</a></li>
+                    </ul>
+                </li>
+                <li class="gnb2">
+                    <a href="../garden/hanguk-garden.html">정원</a>
+                    <ul>
+                        <li><a href="../garden/hanguk-garden.html">한국정원</a></li>
+                    </ul>
+                </li>
+                <li class="gnb3">
+                    <a href="../construct/seongok-seowon.html">건축물</a>
+                    <ul>
+                        <li><a href="../construct/seongok-seowon.html">선곡서원</a></li>
+                        <li><a href="../construct/visitor-center.html">디오니소스</a></li>
+                        <li><a href="../construct/pezo-restaurant.html">위버하우스</a></li>
+                    </ul>
+                </li>
+                <li class="gnb4">
+                    <a href="../board/notice.html">새소식</a>
+                    <ul>
+                        <li><a href="../board/notice.html">공지</a></li>
+                        <li><a href="../board/news.html">언론뉴스</a></li>
+                        <li><a href="../board/scenery.html">메덩골 풍경</a></li>
+                    </ul>
+                </li>
+                <li class="gnb5">
+                    <a href="visitor-guide.html">이용안내</a>
+                    <ul>
+                        <li><a href="visitor-guide.html">관람안내</a></li>
+                        <li><a href="faq.html">자주묻는 질문</a></li>
+                        <li><a href="location.html">오시는 길</a></li>
+                        <li><a href="local-attractions.html">주변 볼거리</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <div id="menuFooter" class="inner01">
+                <div class="m_nav_util">
+                    <a href="../login.html"><span>로그인</span></a>
+                    <a href="#" class="reser"><span>예약하기</span></a>
+                    <a href="#"><span>EN</span></a>
+                </div>
+                <p>경기도 양평군 양동면 메덩골길1 / OPEN. 10:00AM - 06:00PM</p>
+                <a href="https://www.instagram.com/medongaule/" target="_blank"><img src="img/ico_insta.svg" alt="인스타그램"></a>
+            </div>
+        </div>
+    </nav>
+    <div class="dim"></div>
+    <!-- /totalMenu -->
+
+    <div class="modalReserve">
+      <div class="modalReserveBox">
+        <strong>
+          로그인 상태가 아닙니다.<br />비회원으로 예약하기를 진행하시겠어요?
+        </strong>
+        <p>
+          아직 메덩골정원 회원이 아니신가요?<br />회원가입 후 다양한 혜택을
+          받아보세요.
+        </p>
+        <div class="modalBtn">
+          <a href="../reservation/auth.html" class="nonMember"
+            ><span>비회원 예약</span></a
+          >
+          <a href="../login.html" class="btn"><span>로그인 하기</span></a>
+        </div>
+      </div>
+    </div>
+    <!-- /modalReserve -->
+
+    <div id="wrap">
+      <div class="inner03">
+        <div class="locationArea">
+          <h2>오시는 길</h2>
+          <div class="map">
+            <div class="mapIcon">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d6331.152240059775!2d127.72582100000001!3d37.494328!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x356313b73eeac255%3A0x7a8a69a5802d0d2f!2z66mU642p6rOo7KCV7JuQ!5e0!3m2!1sko!2skr!4v1758875357690!5m2!1sko!2skr" width="1244" height="580" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></iframe>
+            </div>
+            <div class="mapIcon_b">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d6331.152240059775!2d127.72582100000001!3d37.494328!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x356313b73eeac255%3A0x7a8a69a5802d0d2f!2z66mU642p6rOo7KCV7JuQ!5e0!3m2!1sko!2skr!4v1758875357690!5m2!1sko!2skr" width="943" height="440" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></iframe>
+            </div>
+            <div class="mapIcon_t">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d6331.152240059775!2d127.72582100000001!3d37.494328!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x356313b73eeac255%3A0x7a8a69a5802d0d2f!2z66mU642p6rOo7KCV7JuQ!5e0!3m2!1sko!2skr!4v1758875357690!5m2!1sko!2skr" width="793" height="367" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></iframe>
+            </div>
+            <div class="mapIcon_m">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d6331.152240059775!2d127.72582100000001!3d37.494328!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x356313b73eeac255%3A0x7a8a69a5802d0d2f!2z66mU642p6rOo7KCV7JuQ!5e0!3m2!1sko!2skr!4v1758875357690!5m2!1sko!2skr" width="485" height="340" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></iframe>
+            </div>
+            <div class="mapText">
+              <span><strong>메덩골정원 주차장</strong> 경기도 양평군 양동면 메덩골길 1</span>
+              <div class="mapLink">
+                <a href=""><span>네이버맵으로 보기</span> <img src="img/icon_link.svg" alt="네이버맵으로 보기"></a>
+                <a href=""><span>카카오맵으로 보기</span> <img src="img/icon_link.svg" alt="카카오맵으로 보기"></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scrollArea">
+        <div class="inner03">
+          <div class="scrollLeft">
+            <h3>메덩골정원<br>오시는 길</h3>
+            <ul class="fixedTab">
+              <li class="active"><a href="#" data-target="seoul">서울</a></li>
+              <li><a href="#" data-target="daejeon">대전</a></li>
+              <li><a href="#" data-target="daegu">대구</a></li>
+              <li><a href="#" data-target="busan">부산</a></li>
+              <li><a href="#" data-target="gangwon">강원도</a></li>
+            </ul>
+          </div>
+          <div class="tabRight">
+            <div class="tabBox" data-group="seoul">
+              <div class="tabTxt">
+                <h4>자가용을 이용할 경우(동양평 IC에서 15분)</h4>
+                <div class="tabTextBox">
+                  <h5>경강로</h5>
+                  <p>
+                    <span>올림픽대로</span><span>경강로</span><span>양동로</span><span>금왕길</span><span>메덩골길</span><span>메덩골정원</span>
+                  </p>
+                </div>
+                <div class="tabTextBox">
+                  <h5>동부간선도로</h5>
+                  <p>
+                    <span>동부간선도로</span><span>성남이천로</span><span>광주원주고속도로</span><span>양동로</span><span>금왕길</span><span>메덩골길</span><span>메덩골정원</span>
+                  </p>
+                </div>
+                <div class="tabTextBox">
+                  <h5>수도권 제2순환 고속도로</h5>
+                  <p>
+                    <span>수도권 제2순환 고속도로(화도-양평) </span><span>중부내륙고속도로</span><span>광주원주고속도로</span><span>양동로</span><br>
+                    <span>금왕길</span><span>메덩골길</span><span>메덩골정원</span>
+                  </p>
+                </div>
+              </div>
+              <div class="tabTxt">
+                <h4>버스를 이용할 경우</h4>
+                <div class="tabTextBox">
+                  <h5>동서울종합터미널</h5>
+                  <p>
+                    <span>동서울종합터미널</span><span>용문 버스터미널</span><span>택시(25분)</span><span>메덩골정원</span>
+                  </p>
+                </div>
+              </div>
+              <div class="tabTxt">
+                <h4>기차를 이용할 경우</h4>
+                <div class="tabTextBox">
+                  <h5>무궁화호</h5>
+                  <p>
+                    <span>청량리역</span><span>양동역</span><span>택시(14분)</span><span>메덩골정원</span>
+                  </p>
+                </div>
+                <div class="tabTextBox">
+                  <h5>경의중앙선</h5>
+                  <p>
+                    <span>청량리역</span><span>용문역</span><span>택시(25분)</span><span>메덩골정원</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="tabBox" data-group="daejeon">
+              <div class="tabTxt">
+                <h4>자가용을 이용할 경우</h4>
+                <div class="tabTextBox">
+                  <h5>중부고속도로</h5>
+                  <p>
+                    <span>중부고속도로</span><span>중부내륙고속도로</span><span>광주원속고속도로</span><span>양동로</span><span>금왕길</span><span>메덩골길</span><span>메덩골정원</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="tabBox" data-group="daegu">
+              <div class="tabTxt">
+                <h4>자가용을 이용할 경우</h4>
+                <div class="tabTextBox">
+                  <h5>중앙고속도로</h5>
+                  <p>
+                    <span>중앙고속도로</span><span>광주원속고속도로</span><span>양동로</span><span>금왕길</span><span>메덩골길</span><span>메덩골정원</span>
+                  </p>
+                </div>
+                <div class="tabTextBox">
+                  <h5>중부내륙고속도로</h5>
+                  <p>
+                    <span>경부고속도로</span><span>중부내륙고속도로</span><span>광주원속고속도로</span><span>양동로</span><span>금왕길</span><span>메덩골길</span><span>메덩골정원</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="tabBox" data-group="busan">
+              <div class="tabTxt">
+                <h4>자가용을 이용할 경우</h4>
+                <div class="tabTextBox">
+                  <h5>중앙고속도로</h5>
+                  <p>
+                    <span>중앙고속도로(부산-대구)</span><span>중앙고속도로</span><span>광주원속고속도로</span><span>양동로</span><span>금왕길</span><span>메덩골길</span><span>메덩골정원</span>
+                  </p>
+                </div>
+                <div class="tabTextBox">
+                  <h5>중부내륙고속도로</h5>
+                  <p>
+                    <span>중앙고속도로(부산-대구)</span><span>경부고속도로</span><span>중부내륙고속도로</span><span>양동로</span><span>금왕길</span><span>메덩골길</span><span>메덩골정원</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="tabBox" data-group="gangwon">
+              <div class="tabTxt">
+                <h4>자가용을 이용할 경우</h4>
+                <div class="tabTextBox">
+                  <h5>양양고속도로</h5>
+                  <p>
+                    <span>서울양양고속도로</span><span>설악로</span><span>경강로</span><span>몰운고갯길</span><span>금왕길</span><span>메덩골길</span><span>메덩골정원</span>
+                  </p>
+                </div>
+                <div class="tabTextBox">
+                  <h5>경강로</h5>
+                  <p>
+                    <span>구룡령로</span><span>청정로</span><span>경강로</span><span>몰운고갯길</span><span>금왕길</span><span>메덩골길</span><span>메덩골정원</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+        <div class="inner01">
+            <div class="footerMain">
+                <a href="" class="btn reser"><span>예약하기</span></a>
+                <figure>
+                    <img src="img/footer-float-01.png" class="defaultImg" alt="">
+                    <img src="img/footer-float-02.png" class="hoverImg" alt="">
+                </figure>
+                <div class="mainText">
+                    <img src="img/img_logo_w.svg" class="footerLogo" alt="">
+                </div>
+            </div>
+            <div class="ftContact">
+                <div class="footerTop">
+                    <ul class="footerNav">
+                        <li><a href="../introduce/about.html">소개</a></li>
+                        <li><a href="../garden/hanguk-garden.html">정원</a></li>
+                        <li><a href="../construct/seongok-seowon.html">건축물</a></li>
+                        <li><a href="../reservation/auth.html">예매</a></li>
+                        <li><a href="../board/notice.html">새소식</a></li>
+                        <li><a href="visitor-guide.html">이용안내</a></li>
+                    </ul>
+                    <a href="https://www.instagram.com/medongaule/" target="_blank" class="sns"><span>인스타그램</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="m16 8.4l-8.9 8.9q-.275.275-.7.275t-.7-.275t-.275-.7t.275-.7L14.6 7H7q-.425 0-.712-.288T6 6t.288-.712T7 5h10q.425 0 .713.288T18 6v10q0 .425-.288.713T17 17t-.712-.288T16 16z" />
+                        </svg></a>
+                </div>
+                <div>
+                    <ul class="leftTop">
+                        <li>사업자명 : 유한회사 엠데일</li>
+                        <li>대표자명 : 류재용</li>
+                        <li>사업자주소 : 경기도 양평군 양동면 메덩골길 43</li>
+                        <li>사업자등록번호 : 687-88-02161</li>
+                        <li>통신판매번호 : 제2025-경기양평-0709호</li>
+                        <li>유선번호 :<a href="tel:0317711700"> 031-771-1700</a></li>
+                    </ul>
+                    <ul class="rightTop">
+                        <li><a href="../terms-of-service.html">서비스 이용약관</a></li>
+                        <li><a href="../privacy-policy.html">개인정보처리방침</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <span class="leftBottom">© 2024 Médongaule. All Rights Reserved.</span>
+                    <span class="rightBottom">
+                        <p class="jt-typo--17">Weather and air quality data from KMA and Korea Environment
+                            Corporation.</p>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/common.js"></script>
+    <script src="js/location.js"></script>
+  </body>
+</html>

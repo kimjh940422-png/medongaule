@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>메덩골정원 | 메덩골정원</title>
+    <!-- favicon -->
+    <link rel="icon" href="img/favicon-32x32.png" type="image/png" />
+
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/about.css" />
+
+    <!-- pretendard font-->
+    <link
+      rel="stylesheet"
+      as="style"
+      crossorigin
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css"
+    />
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- fontawesome kit -->
+    <script
+      src="https://kit.fontawesome.com/8067ba994d.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/jquery-ui.min.js"></script>
+  </head>
+
+  <body>
+        <header>
+        <div class="inner01">
+            <h1>
+                <a href="../index.html">
+                    <span class="blind">logo</span>
+                </a>
+            </h1>
+            <nav>
+                <div class="menuBtn">
+                    <a href="">
+                        <div class="menuBar">
+                            <span class="menuBar01"></span>
+                            <span class="menuBar02"></span>
+                        </div>
+                        <span class="menuText">메뉴</span>
+                    </a>
+                </div>
+                <div class="nav_util">
+                    <a href="../login.html"><span>로그인</span></a>
+                    <a href="#"><span>EN</span></a>
+                    <a href="#" class="reser"><span>예약하기</span></a>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- /header -->
+
+    <nav class="totalMenu">
+        <div class="inner01">
+            <ul>
+                <li class="gnb1">
+                    <a href="about.html">소개</a>
+                    <ul>
+                        <li><a href="about.html">메덩골정원</a></li>
+                        <li><a href="history.html">걸어온 길</a></li>
+                        <li><a href="people.html">함께한 사람들</a></li>
+                        <li><a href="sustainability.html">지속가능성</a></li>
+                    </ul>
+                </li>
+                <li class="gnb2">
+                    <a href="../garden/hanguk-garden.html">정원</a>
+                    <ul>
+                        <li><a href="../garden/hanguk-garden.html">한국정원</a></li>
+                    </ul>
+                </li>
+                <li class="gnb3">
+                    <a href="../construct/seongok-seowon.html">건축물</a>
+                    <ul>
+                        <li><a href="../construct/seongok-seowon.html">선곡서원</a></li>
+                        <li><a href="../construct/visitor-center.html">디오니소스</a></li>
+                        <li><a href="../construct/pezo-restaurant.html">위버하우스</a></li>
+                    </ul>
+                </li>
+                <li class="gnb4">
+                    <a href="../board/notice.html">새소식</a>
+                    <ul>
+                        <li><a href="../board/notice.html">공지</a></li>
+                        <li><a href="../board/news.html">언론뉴스</a></li>
+                        <li><a href="../board/scenery.html">메덩골 풍경</a></li>
+                    </ul>
+                </li>
+                <li class="gnb5">
+                    <a href="../manual/visitor-guide.html">이용안내</a>
+                    <ul>
+                        <li><a href="../manual/visitor-guide.html">관람안내</a></li>
+                        <li><a href="../manual/faq.html">자주묻는 질문</a></li>
+                        <li><a href="../manual/location.html">오시는 길</a></li>
+                        <li><a href="../manual/local-attractions.html">주변 볼거리</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <div id="menuFooter" class="inner01">
+                <div class="m_nav_util">
+                    <a href="../login.html"><span>로그인</span></a>
+                    <a href="#" class="reser"><span>예약하기</span></a>
+                    <a href="#"><span>EN</span></a>
+                </div>
+                <p>경기도 양평군 양동면 메덩골길1 / OPEN. 10:00AM - 06:00PM</p>
+                <a href="https://www.instagram.com/medongaule/" target="_blank"><img src="img/ico_insta.svg" alt="인스타그램"></a>
+            </div>
+        </div>
+    </nav>
+    <div class="dim"></div>
+    <!-- /totalMenu -->
+
+    <div class="modalReserve">
+      <div class="modalReserveBox">
+        <strong>
+          로그인 상태가 아닙니다.<br />비회원으로 예약하기를 진행하시겠어요?
+        </strong>
+        <p>
+          아직 메덩골정원 회원이 아니신가요?<br />회원가입 후 다양한 혜택을
+          받아보세요.
+        </p>
+        <div class="modalBtn">
+          <a href="../reservation/auth.html" class="nonMember"
+            ><span>비회원 예약</span></a
+          >
+          <a href="../login.html" class="btn"><span>로그인 하기</span></a>
+        </div>
+      </div>
+    </div>
+    <!-- /modalReserve -->
+
+    <div id="wrap">
+      <div class="sticky">
+        <!-- ▼ 두 배경 (URL 교체) -->
+        <div class="bg bg2" id="bg2"></div>
+        <div class="bg bg1" id="bg1"></div>
+
+        <!-- ▼ 초기 단계 문장들 -->
+        <div class="center">
+          <div class="msg mobileTxt01">
+            우리의 본성은 자연과 깊이 연결되어 있습니다.<br />문명이 발달하면서
+            우리는 자연과 점차 멀어졌고, 우리의 몸과 마음은 지쳐갔습니다.
+          </div>
+          <div class="msg mobileTxt02">
+            콘트리트 숲 속에서 지친 현대인들에게 필요한 것은 <br />자연의
+            치유력입니다. 우리는 다시 자연과 연결되어야 합니다. <br />건조한
+            일상에서 벗어나 삶을 빛나게 할 영감을 되찾을 시간이 필요합니다.
+          </div>
+          <div class="msg mobileTxt03">
+            경기도 양평, 한 때 메꽃이 흐드러지게 피었던 골짜기에 메덩골정원의
+            이야기가 펼쳐집니다. <br />당신을 자연과 다시 연결시킬 시작점이
+            되기를 바라며..
+          </div>
+        </div>
+
+        <!-- ▼ 어둡게 덮는 오버레이 -->
+        <div class="veil" id="veil"></div>
+
+        <!-- ▼ 두 번째 배경 위에 나타날 최종 문장 -->
+        <div class="final">
+          <div class="finalText" id="finalText" data-aos="fade-up">
+            발길마다 이야기가 흐르는 곳 <br />
+            메덩골정원
+          </div>
+        </div>
+      </div>
+
+      <a href="#" class="reser">
+        <figure><img src="img/m_icon_reser.svg" alt="예약하기"></figure>
+        <span>예약</span>
+      </a>
+    </div>
+
+    <div id="aboutArea">
+      <div class="mission">
+        <div class="aboutSource">
+          <video muted loop autoplay playsinline>
+            <source src="img/vid_mission.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="txtBox">
+          <h3>미션</h3>
+          <p class="koText">
+            자연 친화적 삶을 선도하고, 인문학적 소양 함양에 기여
+          </p>
+          <p class="enText">
+            Our mission is to promote nature-friendly living and cultivate humanities, fostering sustainability and intellectual growth for a better world.
+          </p>
+        </div>
+      </div>
+      <div class="vision">
+        <div class="txtBox">
+          <h3>비전</h3>
+          <p class="koText">천년 지속 월드 클래스 정원</p>
+          <p class="enText">
+            Our vision is to create a world-class garden that lasts for a millennium.
+          </p>
+        </div>
+        <div class="aboutSource">
+          <img src="img/img_vision.jpg" alt="비전" />
+        </div>
+      </div>
+      <div class="coreValues">
+        <div class="aboutSource">
+          <img src="img/img_corevalues.jpg" alt="핵심가치" />
+        </div>
+        <div class="txtBox">
+          <h3>핵심가치</h3>
+          <p class="koText">
+            탁월함, 열정, 품격, 조화, 인간과 자연에 대한 깊은 사랑
+          </p>
+          <p class="enText">
+            Our core values are excellence, passion, dignity, harmony and deep love for nature and humanity.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="aboutMain">
+      <div class="mainImg"></div>
+      <div class="mainTxt" data-aos="fade-up" data-aos-duration="800">
+        <img src="img/ico_logo_w.svg" alt="메덩골정원로고" />
+        <img src="img/img_logo_w.svg" alt="메덩골정원텍스트로고" />
+        <p>
+          메꽃이 많이 피던 골짜기라는 의미의 메덩골은 지리적 설명과 식물학적
+          의미를 모두 담고 있는 독특한 순 우리말입니다. 메덩골정원의
+          위버하우스를 설계한 건축사무소 페소 본 에릭사우젠에서 디자인한
+          메덩골정원의 BI는 자연과 인간의 삶 사이 균형을 찾는 것에서 출발해
+          역시 그 이름처럼 다양한 열린 해석이 가능하도록 디자인되었습니다.
+        </p>
+      </div>
+    </div>
+    
+    <div class="imgListArea">
+      <div class="inner02">
+        <div class="imgTop">
+          <div class="imgArea01">
+            <img src="img/img_List01.jpg" alt="한국 토종 야생화 메꽃">
+            <p>한국 토종 야생화 메꽃</p>
+          </div>
+          <div class="imgArea02">
+            <img src="img/img_List02.jpg" alt="장소로서의 메덩골">
+            <p>장소로서의 메덩골</p>
+          </div>
+        </div>
+        <div class="imgBottom">
+          <div class="imgArea03">
+            <img src="img/img_List03.jpg" alt="자연의 규칙과 상호작용">
+            <p>자연의 규칙과 상호작용</p>
+          </div>
+          <div class="imgArea04">
+            <img src="img/img_List04.jpg" alt="가장 한국적이면서 가장 세계적인 것">
+            <p>가장 한국적이면서 가장 세계적인 것</p>
+          </div>
+        </div>
+      </div>
+
+      
+    </div>
+
+    <footer>
+        <div class="inner01">
+            <div class="footerMain">
+                <a href="" class="btn reser"><span>예약하기</span></a>
+                <figure>
+                    <img src="img/footer-float-01.png" class="defaultImg" alt="">
+                    <img src="img/footer-float-02.png" class="hoverImg" alt="">
+                </figure>
+                <div class="mainText">
+                    <img src="img/img_logo_w.svg" class="footerLogo" alt="">
+                </div>
+            </div>
+            <div class="ftContact">
+                <div class="footerTop">
+                    <ul class="footerNav">
+                        <li><a href="about.html">소개</a></li>
+                        <li><a href="../garden/hanguk-garden.html">정원</a></li>
+                        <li><a href="../construct/seongok-seowon.html">건축물</a></li>
+                        <li><a href="../reservation/auth.html">예매</a></li>
+                        <li><a href="../board/notice.html">새소식</a></li>
+                        <li><a href="../manual/visitor-guide.html">이용안내</a></li>
+                    </ul>
+                    <a href="https://www.instagram.com/medongaule/" target="_blank" class="sns"><span>인스타그램</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="m16 8.4l-8.9 8.9q-.275.275-.7.275t-.7-.275t-.275-.7t.275-.7L14.6 7H7q-.425 0-.712-.288T6 6t.288-.712T7 5h10q.425 0 .713.288T18 6v10q0 .425-.288.713T17 17t-.712-.288T16 16z" />
+                        </svg></a>
+                </div>
+                <div>
+                    <ul class="leftTop">
+                        <li>사업자명 : 유한회사 엠데일</li>
+                        <li>대표자명 : 류재용</li>
+                        <li>사업자주소 : 경기도 양평군 양동면 메덩골길 43</li>
+                        <li>사업자등록번호 : 687-88-02161</li>
+                        <li>통신판매번호 : 제2025-경기양평-0709호</li>
+                        <li>유선번호 :<a href="tel:0317711700"> 031-771-1700</a></li>
+                    </ul>
+                    <ul class="rightTop">
+                        <li><a href="../terms-of-service.html">서비스 이용약관</a></li>
+                        <li><a href="../privacy-policy.html">개인정보처리방침</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <span class="leftBottom">© 2024 Médongaule. All Rights Reserved.</span>
+                    <span class="rightBottom">
+                        <p class="jt-typo--17">Weather and air quality data from KMA and Korea Environment
+                            Corporation.</p>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/common.js"></script>
+    <script src="js/about.js"></script>
+  </body>
+</html>

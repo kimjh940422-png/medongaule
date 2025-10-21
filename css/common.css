@@ -1,0 +1,1305 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --black30: rgba(0, 0, 0, 0.3);
+  --black70: rgba(0, 0, 0, 0.7);
+  --black80: rgba(0, 0, 0, 0.8);
+  --black: #000;
+  --white10: rgba(255, 255, 255, 0.1);
+  --white40: rgba(255, 255, 255, 0.4);
+  --white70: rgba(255, 255, 255, 0.7);
+  --white: #fff;
+  --bg-gray: #f8f8f8;
+  --light-gray: #ddd;
+  --btn-gray: #aaa;
+  --dark-gray: #333;
+  --deep-gray: #666;
+  --gray: #999;
+}
+
+/* 공통 */
+.inner01 {
+  width: 112.81rem;
+  margin: 0 auto;
+}
+
+.inner02 {
+  width: 93.75rem;
+  margin: 0 auto;
+}
+.inner03 {
+  width: 77.75rem;
+  margin: 0 auto;
+}
+
+h2 {
+  font-size: 2.68rem;
+  font-weight: 600;
+}
+
+h3 {
+  font-size: 2.68rem;
+  font-weight: 600;
+  color: var(--white);
+}
+
+.blackText {
+  font-size: 1.31rem;
+  font-weight: 500;
+  color: var(--dark-gray);
+  line-height: 1.6;
+  text-align: center;
+  margin-bottom: 1.25rem;
+}
+
+.whiteText {
+  font-size: 1.31rem;
+  font-weight: 500;
+  color: var(--white);
+  line-height: 1.6;
+  text-align: center;
+  margin-bottom: 1.25rem;
+}
+
+/* 버튼 */
+.btn {
+  display: block;
+  width: 11.87rem;
+  height: 3.12rem;
+  border-radius: 1.87rem;
+  margin-bottom: 0.62rem;
+  text-align: center;
+}
+
+.btn > span {
+  font-size: 1.12rem;
+  font-weight: 600;
+  color: var(--white);
+  text-align: center;
+  padding: 0.62rem 1.87rem;
+  line-height: 3.12rem;
+}
+
+#wrap .reser {
+  display: none;
+}
+
+/* header */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 5.62rem;
+  border-bottom: 1px solid var(--light-gray);
+  background: var(--white);
+  z-index: 100;
+  transition: all 0.4s ease; /* 위치+투명도 전환 */
+}
+
+/* 헤더 숨김 상태 */
+header.hide {
+  transform: translateY(-100%);
+  opacity: 0;
+}
+
+/* 헤더 보임 상태 */
+header.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+header h1 > a {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: block;
+  width: 13.87rem;
+  height: 5.62rem;
+  line-height: 5.62rem;
+  background: url(../img/img_logo.svg) no-repeat center/contain;
+  margin: 0 auto;
+}
+
+header .inner01 nav {
+  width: 100%;
+  height: 5.62rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav > a {
+  display: none;
+}
+
+/* 메뉴 버튼 바 */
+.menuBtn .menuBar01,
+.menuBtn .menuBar02 {
+  display: block;
+  width: 1.43rem;
+  height: 0.12rem;
+  background: var(--black);
+  border-radius: 0.12rem;
+  transition: all 0.3s ease;
+}
+
+.menuBtn .menuBar02 {
+  margin-top: 0.62rem;
+}
+
+/* 메뉴 버튼 X 변환 */
+.menuBtn.active .menuBar01 {
+  transform: rotate(45deg) translate(0.25rem, 0.5rem);
+}
+
+.menuBtn.active .menuBar02 {
+  transform: rotate(-45deg) translate(0rem, -0.31rem);
+}
+.menuBtn > a {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+/* 메뉴 텍스트 슬라이드 */
+.menuText {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  position: relative;
+  height: 1.25rem;
+  /* 텍스트 높이에 맞춰 조절 */
+  font-size: 0.87rem;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+.menuText:hover {
+  color: var(--deep-gray);
+}
+
+.menuText span {
+  display: block;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  transition: all 0.4s ease;
+}
+
+/* nav_util */
+header nav .nav_util {
+  display: flex;
+  gap: 1.87rem;
+  align-items: center;
+}
+
+header nav .nav_util .reser {
+  display: block;
+  width: 8.12rem;
+  height: 2.37rem;
+  background: var(--black);
+  color: var(--white);
+  text-align: center;
+  line-height: 2.37rem;
+  border-radius: 1.87rem;
+  transition: all 0.3s;
+}
+
+header nav .nav_util .reser:hover {
+  background: var(--dark-gray);
+  color: var(--white);
+}
+
+header nav .nav_util > a > span {
+  font-size: 0.87rem;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+header nav .nav_util > a:hover {
+  color: var(--deep-gray);
+}
+
+/* totalMenu */
+.totalMenu {
+  position: fixed;
+  top: 5.62rem; /* 헤더 바로 아래 */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  background: var(--white);
+  z-index: 99;
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.4s ease;
+}
+
+.totalMenu.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.totalMenu > div > ul {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  gap: 3.75rem;
+  padding: 3.75rem 0 8.75rem;
+  background: var(--white);
+}
+
+.totalMenu > div > ul > li {
+  width: 8.75rem;
+  text-align: center;
+}
+
+.totalMenu > div > ul > li > a {
+  display: block;
+  font-size: 1.68rem;
+  font-weight: 600;
+  margin-bottom: 1.37rem;
+}
+
+.totalMenu > div > ul > li > ul {
+  display: block; /* PC에서는 항상 보임 */
+  max-height: none;
+  overflow: visible;
+  transition: none;
+}
+
+.totalMenu > div > ul > li > ul > li a {
+  font-size: 1.12rem;
+  font-weight: 600;
+  line-height: 2.2;
+  color: var(--gray);
+  transition: all 0.3s;
+}
+
+.totalMenu > div > ul > li > ul > li:hover a {
+  color: var(--black);
+}
+
+.totalMenu > div > #menuFooter {
+  position: relative;
+  width: 100%;
+  background: var(--white);
+}
+
+.totalMenu > div > #menuFooter img {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0.4;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+
+.totalMenu > div > #menuFooter img:hover {
+  opacity: 1;
+}
+#menuFooter .m_nav_util {
+  display: none;
+}
+
+/* dim */
+.dim {
+  position: fixed;
+  inset: 0;
+  background: var(--black70);
+  opacity: 0;
+  transition: all 0.4s ease;
+  pointer-events: none;
+  display: none;
+  z-index: 90;
+}
+
+.dim.active {
+  display: block;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.menuBtn {
+  display: block;
+}
+/* 메뉴 버튼 X 변환 */
+.menuBtn.active .menuBar01 {
+  transform: rotate(45deg) translate(0.12rem, 0.31rem);
+  transition: all 0.3s;
+}
+
+.menuBtn.active .menuBar02 {
+  transform: rotate(-45deg) translate(0.18rem, -0.43rem);
+  transition: all 0.3s;
+}
+
+/* modalReserve */
+.modalReserve {
+  position: fixed;
+  inset: 0;
+  background: var(--black70);
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  display: none;
+}
+.modalReserve .modalReserveBox {
+  width: 25rem;
+  background: var(--white);
+  text-align: center;
+  padding: 2.5rem;
+}
+.modalReserve .modalReserveBox strong {
+  font-size: 1.12rem;
+  line-height: 1.6;
+  color: var(--dark-gray);
+}
+.modalReserve .modalReserveBox p {
+  font-size: 0.87rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--gray);
+  margin-top: 0.5rem;
+}
+.modalReserve .modalReserveBox .modalBtn {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0.62rem;
+}
+.modalReserve .modalReserveBox .modalBtn .nonMember {
+  display: block;
+  width: 9.75rem;
+  height: 2.87rem;
+  border-radius: 3.12rem;
+  background: var(--white);
+  border: 1px solid var(--gray);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 2.87rem;
+  margin-top: 1.87rem;
+  transition: all 0.3s;
+}
+.modalReserve .modalReserveBox .modalBtn .nonMember:hover {
+  background: var(--bg-gray);
+}
+.modalReserve .modalReserveBox .modalBtn .btn {
+  display: block;
+  width: 9.75rem;
+  height: 2.87rem;
+  background: var(--black);
+  transition: all 0.3s;
+}
+.modalReserve .modalReserveBox .modalBtn .btn > span {
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 0.68rem 2.5rem;
+  line-height: 2.87rem;
+}
+.modalReserve .modalReserveBox .modalBtn .btn:hover {
+  background: var(--dark-gray);
+}
+
+/* menuFooter */
+#menuFooter {
+  height: 4.81rem;
+  margin: 0 auto;
+  border-top: 1px solid #ddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#menuFooter > p {
+  width: 100%;
+  font-size: 0.87rem;
+  font-weight: 600;
+  color: var(--deep-gray);
+  text-align: center;
+  line-height: 4.81rem;
+}
+
+#menuFooter > i {
+  font-size: 1.25rem;
+  color: var(--deep-gray);
+  text-align: end;
+}
+
+/* footer */
+footer {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--black);
+  color: var(--white);
+}
+
+footer .footerMain {
+  position: relative;
+  height: 50rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+footer .footerMain .defaultImg,
+footer .footerMain .hoverImg {
+  position: absolute;
+  width: 27.5rem;
+  height: 27.5rem;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transition: all 0.4s ease-out;
+}
+
+/* 기본 상태 */
+footer .footerMain .defaultImg {
+  transform: translate(-50%, -50%) scale(1);
+  opacity: 1;
+  transition: all 0.4s ease;
+}
+
+footer .footerMain .hoverImg {
+  transform: translate(-50%, -50%) scale(0);
+  opacity: 0;
+  transition: all 0.4s ease;
+}
+
+/* 버튼 hover 시 */
+footer .footerMain .btn:hover ~ figure .defaultImg {
+  transform: translate(-50%, -50%) scale(0);
+  opacity: 0;
+}
+
+footer .footerMain .btn:hover ~ figure .hoverImg {
+  transform: translate(-50%, -50%) scale(1);
+  opacity: 1;
+}
+
+footer .footerMain .mainText {
+  position: absolute;
+}
+
+footer .footerMain .mainText .footerLogo {
+  width: 28.12rem;
+  height: 3.12rem;
+  margin-bottom: 1.25rem;
+  z-index: 10;
+}
+
+footer .footerMain .btn {
+  position: absolute;
+  top: 56%;
+  transform: translateY(-56%);
+  display: block;
+  width: 8.12rem;
+  height: 2.37rem;
+  background: var(--black80);
+  margin: 0 auto;
+  transition: all 0.4s ease;
+  z-index: 10;
+}
+
+footer .footerMain .btn:hover {
+  background: var(--white);
+}
+
+footer .footerMain .btn span {
+  font-size: 0.87rem;
+  line-height: 2.37rem;
+}
+
+footer .footerMain .btn:hover span {
+  color: var(--black);
+}
+
+footer .ftContact .footerTop {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1.68rem;
+  border-bottom: 1px solid var(--white);
+  margin-bottom: 1.68rem;
+}
+
+footer .ftContact .footerTop .footerNav {
+  display: flex;
+  align-items: center;
+  gap: 0.93rem;
+  font-size: 1.12rem;
+  font-weight: 600;
+  color: var(--white);
+  transition: all 0.3s;
+}
+
+footer .ftContact .footerTop a {
+  display: flex;
+  align-items: center;
+  color: var(--white);
+  transition: all 0.3s;
+}
+
+footer .ftContact .footerTop .footerNav:hover,
+footer .ftContact .footerTop a:hover {
+  color: var(--white40);
+}
+
+footer .ftContact div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.87rem;
+  font-weight: 500;
+  margin-bottom: 0.62rem;
+  color: var(--white40);
+}
+
+footer .ftContact .leftTop {
+  display: flex;
+  align-items: center;
+  gap: 0.93rem;
+}
+
+footer .ftContact .rightTop {
+  display: flex;
+  align-items: center;
+  gap: 0.93rem;
+  color: var(--white);
+}
+
+footer .ftContact .rightTop li:hover {
+  text-decoration: underline;
+}
+
+footer .ftContact div:last-child {
+  margin-bottom: 3.12rem;
+}
+
+/* ==========노트북 반응형============= */
+@media screen and (max-width: 1023px) {
+  .inner01 {
+    width: 58.93rem;
+  }
+  .inner02 {
+    width: 58.93rem;
+  }
+  .inner03 {
+    width: 58.93rem;
+  }
+
+  h2 {
+    font-size: 2.25rem;
+  }
+
+  h3 {
+    font-size: 2.25rem;
+  }
+
+  .blackText {
+    font-size: 1.25rem;
+  }
+
+  .whiteText {
+    font-size: 1.25rem;
+  }
+
+  /* 버튼 */
+  .btn {
+    width: 11.68rem;
+    height: 3rem;
+    margin-bottom: 0.5rem;
+  }
+  .btn > span {
+    font-size: 1.06rem;
+    padding: 0.68rem 2.5rem;
+    line-height: 3rem;
+  }
+
+  #wrap .reser {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    bottom: 3%;
+    right: 4%;
+    width: 4.25rem;
+    height: 4.25rem;
+    background: #eee;
+    border-radius: 50%;
+  }
+  #wrap .reser figure {
+    width: 1.37rem;
+  }
+  #wrap .reser figure img {
+    max-width: 100%;
+  }
+
+  /* header */
+  header {
+    inset: 0;
+    height: 4.25rem;
+  }
+  header h1 {
+    position: relative;
+    width: 58.93rem;
+    z-index: 101;
+  }
+  header h1 > a {
+    width: 10.5rem;
+    height: 4.25rem;
+    line-height: 4.25rem;
+    margin: 0;
+  }
+
+  header .inner01 nav {
+    position: relative;
+    width: 58.93rem;
+    height: 4.25rem;
+    justify-content: end;
+    z-index: 100;
+  }
+
+  /* 메뉴 버튼 바 */
+  .menuBtn {
+    position: absolute;
+    right: 0;
+  }
+  .menuBtn .menuBar01,
+  .menuBtn .menuBar02 {
+    width: 1.5rem;
+  }
+  .menuBtn > a {
+    display: block;
+  }
+
+  /* 메뉴 텍스트 슬라이드 */
+  .menuText {
+    display: none;
+  }
+
+  /* nav_util */
+  header nav .nav_util {
+    display: none;
+  }
+
+  .totalMenu {
+    inset: 0;
+    top: 4.25rem; /* 헤더 바로 아래 */
+    left: 50%;
+    height: 100vh;
+    padding: 1.87rem 2.5rem;
+  }
+  .totalMenu > div > ul {
+    justify-content: left;
+    align-items: center;
+    flex-direction: column;
+    gap: 0;
+    padding: 0;
+  }
+
+  .totalMenu > div > ul > li {
+    position: relative;
+    width: 100%;
+    text-align: left;
+  }
+  .totalMenu > div > ul > li::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: url(../img/m_icon_bottom_arrow.svg) no-repeat center;
+    width: 1.12rem;
+    height: 4.06em;
+    text-align: center;
+    line-height: 4.06rem;
+    opacity: 0.5;
+    transform: rotateX(0);
+    transition: all 0.3s ease;
+  }
+  .totalMenu > div > ul > li.open::before {
+    transform: rotateX(180deg);
+    opacity: 1;
+  }
+
+  .totalMenu > div > ul > li > a {
+    font-size: 1.5rem;
+    line-height: 4.06rem;
+    margin: 0;
+  }
+
+  .totalMenu > div > ul > li > a > ul {
+    max-height: 0; /* 높이 0으로 숨김 */
+    overflow: hidden;
+    transition: all 0.3s ease;
+  }
+
+  /* 열릴 때 */
+  .totalMenu > div > ul > li.open > a > ul {
+    width: 100%;
+    max-height: 1000px; /* 충분히 큰 값 지정 */
+    padding: 1.12rem 0;
+  }
+  .totalMenu > div > ul > li > ul {
+    width: 100%;
+    padding: 0;
+    background: var(--bg-gray);
+  }
+
+  .totalMenu > div > ul > li > ul > li a {
+    font-size: 1.06rem;
+  }
+
+  .totalMenu > div > ul > li > ul > li:hover a {
+    display: inherit;
+  }
+  .totalMenu > div > #menuFooter {
+    position: absolute;
+    bottom: 6.25rem;
+    width: 58.93rem;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    text-align: left;
+  }
+
+  .totalMenu > div > #menuFooter img:hover {
+    opacity: 0.4;
+  }
+
+  #menuFooter > p {
+    text-align: left;
+    line-height: 3rem;
+    margin-top: -5px;
+  }
+  #menuFooter .m_nav_util {
+    display: flex;
+    gap: 1.87rem;
+    width: 100%;
+    text-align: left;
+    padding-top: 1.25rem;
+  }
+  #menuFooter .m_nav_util > a {
+    position: relative;
+    display: block;
+    font-size: 1.06rem;
+    font-weight: 600;
+  }
+  #menuFooter .m_nav_util > a::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: -25%;
+    transform: translateY(-50%);
+    width: 2px;
+    height: 60%;
+    background: var(--gray);
+  }
+  #menuFooter .m_nav_util > a:last-child::after {
+    display: none;
+  }
+
+  /* modalReserve */
+  .modalReserve .modalReserveBox strong {
+    font-size: 1.06rem;
+    line-height: 1.5;
+  }
+  .modalReserve .modalReserveBox .modalBtn {
+    gap: 0.5rem;
+  }
+
+  /* footer */
+
+  footer .footerMain {
+    height: 40.5rem;
+  }
+
+  footer .footerMain .defaultImg {
+    width: 22.25rem;
+    height: 22.25rem;
+  }
+  footer .footerMain .hoverImg {
+    display: none;
+  }
+
+  /* 기본 상태 */
+  footer .footerMain .hoverImg {
+    display: none;
+  }
+
+  /* 버튼 hover 시 */
+  footer .footerMain .btn:hover ~ figure .defaultImg {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+  }
+
+  footer .footerMain .btn:hover ~ figure .hoverImg {
+    display: none;
+  }
+
+  footer .footerMain .mainText .footerLogo {
+    width: 22.75rem;
+    margin-bottom: 2.5rem;
+  }
+
+  footer .footerMain .btn {
+    width: 8.06rem;
+  }
+
+  footer .footerMain .btn:hover {
+    background: var(--black80);
+  }
+
+  footer .footerMain .btn:hover span {
+    color: var(--white);
+  }
+
+  footer .ftContact .footerTop {
+    padding: 3rem 0 1.5rem;
+    margin-bottom: 0;
+  }
+
+  footer .ftContact .footerTop .footerNav {
+    font-size: 1.06rem;
+  }
+
+  footer .ftContact .leftTop {
+    flex-wrap: wrap;
+    width: 40.12rem;
+    padding-top: 1.5rem;
+    line-height: 0.5;
+  }
+
+  footer .ftContact .rightTop li:hover {
+    text-decoration: none;
+  }
+
+  footer .ftContact div:last-child {
+    padding: 0.31rem 0 3rem;
+  }
+}
+
+/* ========== 태블릿 반응형============= */
+@media screen and (max-width: 860px) {
+  /* 공통 */
+  .inner01 {
+    width: 49.56rem;
+  }
+  .inner02 {
+    width: 49.56rem;
+  }
+  .inner03 {
+    width: 49.56rem;
+  }
+
+  h2 {
+    font-size: 2.56rem;
+  }
+
+  h3 {
+    font-size: 2.56rem;
+  }
+
+  .blackText {
+    font-size: 1.43rem;
+    line-height: 1.5;
+  }
+
+  .whiteText {
+    font-size: 1.43rem;
+    line-height: 1.5;
+  }
+
+  /* 버튼 */
+  .btn {
+    width: 13.12rem;
+    height: 3.37rem;
+  }
+
+  .btn > span {
+    font-size: 1.25rem;
+    padding: 0.81rem 0;
+    line-height: 3.37rem;
+  }
+
+  #wrap .reser {
+    /* bottom: 3%;
+    right: 4%; */
+    width: 4.81rem;
+    height: 4.81rem;
+  }
+  #wrap .reser figure {
+    width: 1.56rem;
+  }
+
+  /* header */
+  header {
+    height: 4.75rem;
+  }
+
+  header h1 {
+    width: 49.56rem;
+  }
+
+  header h1 > a {
+    width: 11.81rem;
+    height: 4.75rem;
+    line-height: 4.75rem;
+  }
+
+  header .inner01 nav {
+    width: 49.56rem;
+    height: 4.75rem;
+  }
+
+  /* 메뉴 버튼 바 */
+
+  .menuBtn .menuBar01,
+  .menuBtn .menuBar02 {
+    width: 1.68rem;
+  }
+
+  /* totalMenu */
+  .totalMenu {
+    top: 4.75rem; /* 헤더 바로 아래 */
+    padding: 1.31rem 2.5rem;
+  }
+  .totalMenu > div > ul > li::before {
+    width: 1.31rem;
+    height: 4.93em;
+    line-height: 4.93rem;
+  }
+
+  .totalMenu > div > ul > li > a {
+    font-size: 1.68rem;
+    line-height: 4.93rem;
+  }
+
+  .totalMenu > div > ul > li > ul > li a {
+    font-size: 1.25rem;
+  }
+  .totalMenu > div > #menuFooter {
+    bottom: 5rem;
+    width: 49.56rem;
+  }
+  #menuFooter .m_nav_util > a {
+    font-size: 1.25rem;
+  }
+
+  /* modalReserve */
+  .modalReserve .modalReserveBox strong {
+    font-size: 1rem;
+  }
+
+  /* footer */
+
+  footer .footerMain {
+    height: 45.37rem;
+  }
+
+  footer .footerMain .defaultImg {
+    width: 24.93rem;
+    height: 24.93rem;
+  }
+
+  footer .footerMain .mainText .footerLogo {
+    width: 25.5rem;
+  }
+
+  footer .footerMain .btn {
+    width: 9rem;
+  }
+  footer .ftContact .footerTop {
+    font-size: 1rem;
+    padding: 3.37rem 0 1.68rem;
+  }
+
+  footer .ftContact .footerTop .footerNav {
+    font-size: 1.25rem;
+  }
+  footer .ftContact .leftTop {
+    width: 32.75rem;
+    padding-top: 1.68rem;
+  }
+  footer .ftContact .leftTop,
+  footer .ftContact .rightTop {
+    font-size: 1rem;
+    line-height: 0.62rem;
+  }
+  footer .ftContact div:last-child {
+    display: block;
+    line-height: 1.56rem;
+    margin-bottom: 0;
+  }
+  footer .ftContact div:last-child .leftBottom {
+    flex-wrap: wrap;
+    width: 100%;
+    display: block;
+  }
+}
+/* ========== 모바일 반응형============= */
+@media screen and (max-width: 540px) {
+  /* 공통 */
+  .inner01 {
+    width: 30.31rem;
+  }
+  .inner02 {
+    width: 30.31rem;
+  }
+  .inner03 {
+    width: 30.31rem;
+  }
+
+  h2 {
+    font-size: 3rem;
+  }
+
+  /* h3 {
+    font-size: 2.56rem;
+  } */
+
+  .blackText {
+    font-size: 1.56rem;
+    line-height: 1.6;
+  }
+
+  .whiteText {
+    font-size: 1.56rem;
+    line-height: 1.6;
+  }
+
+  /* 버튼 */
+  .btn {
+    width: 15.68rem;
+    height: 4rem;
+  }
+
+  .btn > span {
+    font-size: 1.43rem;
+    padding: 1rem 0;
+    line-height: 4rem;
+  }
+
+  #wrap .reser {
+    bottom: 2%;
+    right: 3%;
+    width: 5.93rem;
+    height: 5.93rem;
+  }
+  #wrap .reser figure {
+    width: 1.87rem;
+  }
+  #wrap .reser > span {
+    font-size: 1.25rem;
+  }
+
+  /* header */
+  header {
+    height: 5.87rem;
+  }
+
+  header h1 {
+    width: 30.31rem;
+  }
+
+  header h1 > a {
+    width: 14.56rem;
+    height: 5.87rem;
+    line-height: 5.87rem;
+  }
+
+  header .inner01 nav {
+    width: 30.31rem;
+    height: 5.87rem;
+  }
+
+  /* 메뉴 버튼 바 */
+
+  .menuBtn .menuBar01,
+  .menuBtn .menuBar02 {
+    width: 2.12rem;
+  }
+
+  .menuBtn .menuBar02 {
+    margin-top: 0.93rem;
+  }
+  /* 메뉴 버튼 X 변환 */
+  .menuBtn.active .menuBar01 {
+    transform: rotate(45deg) translate(0.35rem, 0.6rem);
+  }
+
+  .menuBtn.active .menuBar02 {
+    transform: rotate(-45deg) translate(0.1rem, -0.31rem);
+  }
+
+  /* totalMenu */
+  .totalMenu {
+    top: 5.87rem;
+    height: 100vh;
+    padding: 1.56rem 0;
+  }
+
+  .totalMenu > div > ul > li > a {
+    font-size: 2.12rem;
+    line-height: 6.06rem;
+  }
+
+  .totalMenu > div > ul > li > ul > li a {
+    font-size: 1.43rem;
+  }
+  .totalMenu > div > #menuFooter {
+    bottom: 10rem;
+    width: 30.31rem;
+    display: block;
+  }
+  #menuFooter > p {
+    width: 18.75rem;
+    font-size: 1.25rem;
+    font-weight: 500;
+    text-align: left;
+    line-height: 1.4;
+    margin-top: 1.25rem;
+  }
+  #menuFooter .m_nav_util {
+    display: flex;
+    gap: 1.87rem;
+    width: 100%;
+    text-align: left;
+    padding-top: 1.87rem;
+  }
+  #menuFooter .m_nav_util > a {
+    font-size: 1.43rem;
+  }
+  .totalMenu > div > #menuFooter img {
+    width: 2.12rem;
+  }
+
+  /* modalReserve */
+  .modalReserve .modalReserveBox {
+    width: 30.31rem;
+    padding: 2.43rem;
+  }
+  .modalReserve .modalReserveBox strong {
+    font-size: 1.43rem;
+    line-height: 1.4;
+  }
+  .modalReserve .modalReserveBox p {
+    font-size: 1.25rem;
+    margin-top: 0.62rem;
+  }
+  .modalReserve .modalReserveBox .modalBtn {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 0.62rem;
+  }
+  .modalReserve .modalReserveBox .modalBtn .nonMember {
+    width: 12.87rem;
+    height: 3.81rem;
+    font-size: 1.25rem;
+    line-height: 3.81rem;
+  }
+  .modalReserve .modalReserveBox .modalBtn .btn {
+    width: 12.87rem;
+    height: 3.81rem;
+  }
+  .modalReserve .modalReserveBox .modalBtn .btn > span {
+    font-size: 1.25rem;
+    line-height: 3.81rem;
+  }
+  .modalReserve .modalReserveBox .modalBtn .btn:hover {
+    background: var(--black);
+  }
+
+  /* footer */
+
+  footer .footerMain {
+    height: 48.5rem;
+  }
+
+  footer .footerMain .defaultImg {
+    width: 30.31rem;
+    height: 30.31rem;
+  }
+
+  footer .footerMain .mainText .footerLogo {
+    width: 26rem;
+  }
+
+  footer .footerMain .btn {
+    width: 11.12rem;
+    height: 3.12rem;
+    background: var(--white);
+  }
+
+  footer .footerMain .btn span {
+    font-size: 1.25rem;
+    line-height: 3.12rem;
+    color: var(--black);
+  }
+
+  footer .ftContact .footerTop {
+    position: relative;
+    width: 100%;
+    display: block;
+    padding: 0 0 1.68rem;
+    border-bottom: 1px solid var(--white40);
+    margin-bottom: 0;
+  }
+
+  footer .ftContact .footerTop .footerNav {
+    justify-content: space-between;
+    font-size: 1.43rem;
+  }
+
+  footer .ftContact .footerTop .sns {
+    position: absolute;
+    top: 6.25rem;
+    color: var(--white70);
+    font-size: 1.25rem;
+  }
+
+  footer .ftContact div {
+    display: block;
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.4;
+    margin-bottom: 0.62rem;
+    color: var(--white40);
+  }
+
+  footer .ftContact .leftTop {
+    display: block;
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.6;
+    margin-top: 9.37rem;
+  }
+
+  footer .ftContact .rightTop {
+    position: absolute;
+    bottom: 400px;
+    display: block;
+    font-size: 1.25rem;
+    line-height: 2;
+    color: var(--white70);
+  }
+  footer .ftContact div:last-child {
+    margin-bottom: 3.12rem;
+  }
+  .totalMenu > div {
+    position: relative;
+  }
+  .totalMenu > div > #menuFooter {
+    position: absolute;
+    bottom: -9.37rem;
+  }
+}

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>자주묻는 질문 | 메덩골정원</title>
+    <!-- favicon -->
+    <link rel="icon" href="img/favicon-32x32.png" type="image/png" />
+
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/faq.css" />
+
+    <!-- pretendard font-->
+    <link
+      rel="stylesheet"
+      as="style"
+      crossorigin
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css"
+    />
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- fontawesome kit -->
+    <script
+      src="https://kit.fontawesome.com/8067ba994d.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/jquery-ui.min.js"></script>
+  </head>
+
+  <body>
+        <header>
+        <div class="inner01">
+            <h1>
+                <a href="../index.html">
+                    <span class="blind">logo</span>
+                </a>
+            </h1>
+            <nav>
+                <div class="menuBtn">
+                    <a href="">
+                        <div class="menuBar">
+                            <span class="menuBar01"></span>
+                            <span class="menuBar02"></span>
+                        </div>
+                        <span class="menuText">메뉴</span>
+                    </a>
+                </div>
+                <div class="nav_util">
+                    <a href="../login.html"><span>로그인</span></a>
+                    <a href="#"><span>EN</span></a>
+                    <a href="#" class="reser"><span>예약하기</span></a>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- /header -->
+
+    <nav class="totalMenu">
+        <div class="inner01">
+            <ul>
+                <li class="gnb1">
+                    <a href="../introduce/about.html">소개</a>
+                    <ul>
+                        <li><a href="../introduce/about.html">메덩골정원</a></li>
+                        <li><a href="../introduce/history.html">걸어온 길</a></li>
+                        <li><a href="../introduce/people.html">함께한 사람들</a></li>
+                        <li><a href="../introduce/sustainability.html">지속가능성</a></li>
+                    </ul>
+                </li>
+                <li class="gnb2">
+                    <a href="../garden/hanguk-garden.html">정원</a>
+                    <ul>
+                        <li><a href="../garden/hanguk-garden.html">한국정원</a></li>
+                    </ul>
+                </li>
+                <li class="gnb3">
+                    <a href="../construct/seongok-seowon.html">건축물</a>
+                    <ul>
+                        <li><a href="../construct/seongok-seowon.html">선곡서원</a></li>
+                        <li><a href="../construct/visitor-center.html">디오니소스</a></li>
+                        <li><a href="../construct/pezo-restaurant.html">위버하우스</a></li>
+                    </ul>
+                </li>
+                <li class="gnb4">
+                    <a href="../board/notice.html">새소식</a>
+                    <ul>
+                        <li><a href="../board/notice.html">공지</a></li>
+                        <li><a href="../board/news.html">언론뉴스</a></li>
+                        <li><a href="../board/scenery.html">메덩골 풍경</a></li>
+                    </ul>
+                </li>
+                <li class="gnb5">
+                    <a href="visitor-guide.html">이용안내</a>
+                    <ul>
+                        <li><a href="visitor-guide.html">관람안내</a></li>
+                        <li><a href="faq.html">자주묻는 질문</a></li>
+                        <li><a href="location.html">오시는 길</a></li>
+                        <li><a href="local-attractions.html">주변 볼거리</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <div id="menuFooter" class="inner01">
+                <div class="m_nav_util">
+                    <a href="../login.html"><span>로그인</span></a>
+                    <a href="#" class="reser"><span>예약하기</span></a>
+                    <a href="#"><span>EN</span></a>
+                </div>
+                <p>경기도 양평군 양동면 메덩골길1 / OPEN. 10:00AM - 06:00PM</p>
+                <a href="https://www.instagram.com/medongaule/" target="_blank"><img src="img/ico_insta.svg" alt="인스타그램"></a>
+            </div>
+        </div>
+    </nav>
+    <div class="dim"></div>
+    <!-- /totalMenu -->
+
+    <div class="modalReserve">
+      <div class="modalReserveBox">
+        <strong>
+          로그인 상태가 아닙니다.<br />비회원으로 예약하기를 진행하시겠어요?
+        </strong>
+        <p>
+          아직 메덩골정원 회원이 아니신가요?<br />회원가입 후 다양한 혜택을
+          받아보세요.
+        </p>
+        <div class="modalBtn">
+          <a href="../reservation/auth.html" class="nonMember"
+            ><span>비회원 예약</span></a
+          >
+          <a href="../login.html" class="btn"><span>로그인 하기</span></a>
+        </div>
+      </div>
+    </div>
+    <!-- /modalReserve -->
+
+    <div id="wrap">
+      <div class="inner03">
+        <h2>자주묻는 질문</h2>
+        <ul class="tabMenu">
+            <li><a href="#" class="active" data-target="all">전체</a></li>
+            <li><a href="#" data-target="view">관람</a></li>
+            <li><a href="#" data-target="reservation">예약</a></li>
+            <li><a href="#" data-target="membership">멤버십</a></li>
+            <li><a href="#" data-target="traffic">시설 및 교통</a></li>
+        </ul>
+        <div class="faqList">
+            <div class="faqArea">
+                <a href="#" class="faqTitle">
+                    <h3 class="allItem" data-group="traffic">메덩골정원까지 가는 길은 어떻게 되나요?</h3>
+                    <img src="img/icon_bottom_arrow.svg" alt="열기">
+                </a>
+                <div class="panel">메덩골정원 방문 시 자가용 또는 대중교통 이용 방법은 오시는길 페이지를 참고해주시기 바랍니다.</div>
+            </div>
+            <div class="faqArea">
+                <a href="" class="faqTitle">
+                    <h3 class="allItem" data-group="traffic">메덩골정원에 주차시설이 있나요?</h3>
+                    <img src="img/icon_bottom_arrow.svg" alt="열기">
+                </a>
+                <div class="panel">메덩골정원은 약 230대의 일반 승용차를 수용할 수 있는 주차장을 운영하고 있습니다.</div>
+            </div>
+            <div class="faqArea">
+                <a href="" class="faqTitle">
+                    <h3 class="allItem" data-group="traffic">물품 보관 장소가 있을까요?</h3>
+                    <img src="img/icon_bottom_arrow.svg" alt="열기">
+                </a>
+                <div class="panel">물품보관함은 준비 중에 있습니다. 소지품은 소형 가방(20x30x10cm 이하)만 반입 가능하오니, 짐은 차량에 보관하시거나 휴대용품을 최소화하여 방문해 주시기 바랍니다.</div>
+            </div>
+            <div class="faqArea">
+                <a href="" class="faqTitle">
+                    <h3 class="allItem" data-group="traffic">흡연 구역이 있나요?</h3>
+                    <img src="img/icon_bottom_arrow.svg" alt="열기">
+                </a>
+                <div class="panel">메덩골정원은 주차장을 비롯하여 모든 장소가 금연 구역입니다.</div>
+            </div>
+            <div class="faqArea">
+                <a href="" class="faqTitle">
+                    <h3 class="allItem" data-group="traffic">메덩골정원 내에 어떤 시설이 있나요?</h3>
+                    <img src="img/icon_bottom_arrow.svg" alt="열기">
+                </a>
+                <div class="panel">현재 관람 가능한 한국정원에는 야외 정원 공간과 건축물이 있으며, 한국정원 내 위치한 건축물 내부에는 서재, 전시 공간, 간단한 다과와 음료를 즐기실 수 있는 카페 등이 마련되어 있습니다. 현대정원과 기타 건축물은 순차적으로 공개될 예정입니다.</div>
+            </div>
+            <div class="faqArea">
+                <a href="" class="faqTitle">
+                    <h3 class="allItem" data-group="traffic">식사할 공간이 있나요?</h3>
+                    <img src="img/icon_bottom_arrow.svg" alt="열기">
+                </a>
+                <div class="panel">‘위버하우스’ 내 레스토랑을 준비 중입니다. 그 전까지는 선곡서원에 위치한 ‘카페 선곡’에서 샌드위치와 간식(떡·구움과자)을 이용해 주세요.</div>
+            </div>
+            <div class="faqArea">
+                <a href="" class="faqTitle">
+                    <h3 class="allItem" data-group="membership">연간 회원권 판매 계획은 없나요?</h3>
+                    <img src="img/icon_bottom_arrow.svg" alt="열기">
+                </a>
+                <div class="panel">다양한 혜택이 포함된 연간 회원권을 준비 중이며, 곧 안내해 드릴 예정입니다.</div>
+            </div>
+            <div class="faqArea">
+                <a href="" class="faqTitle">
+                    <h3 class="allItem" data-group="reservation">예매가 가능한 날짜는 언제인가요?</h3>
+                    <img src="img/icon_bottom_arrow.svg" alt="열기">
+                </a>
+                <div class="panel">매월 20일경, 다음 달 한 달분 예약이 일괄 오픈됩니다. (예: 8월 20일 → 9월 예약 오픈)</div>
+            </div>
+            <div class="faqArea">
+                <a href="" class="faqTitle">
+                    <h3 class="allItem" data-group="reservation">회원가입을 해야 온라인 예매가 가능한가요?</h3>
+                    <img src="img/icon_bottom_arrow.svg" alt="열기">
+                </a>
+                <div class="panel">비회원도 본인인증 및 개인정보 수집 동의를 하신 후에 예매가 가능합니다.</div>
+            </div>
+            <div class="faqArea">
+                <a href="" class="faqTitle">
+                    <h3 class="allItem" data-group="reservation">관람 당일 예매 및 취소가 가능한가요?</h3>
+                    <img src="img/icon_bottom_arrow.svg" alt="열기">
+                </a>
+                <div class="panel">홈페이지에서는 당일 예매가 불가합니다. 다만 현장 발권 수량을 별도로 마련해 두었으므로, 당일 관람을 원하실 경우 현장에서 발권하실 수 있습니다. 현장 발권 수량이 조기 마감될 경우 인스타그램을 통해 안내드립니다.</div>
+            </div>
+            <div class="faqArea">
+                <a href="" class="faqTitle">
+                    <h3 class="allItem" data-group="reservation">예매를 취소하려면 어떻게 하나요?</h3>
+                    <img src="img/icon_bottom_arrow.svg" alt="열기">
+                </a>
+                <div class="panel">예매 취소는 아래 방법으로 진행하실 수 있습니다.<br>
+                    <br>
+                    - 회원 예약: 로그인 → 마이페이지 → 예약 내역 → [취소] 클릭<br>
+                    <br>
+                    - 비회원 예약: 로그인 → 화면 하단 [비회원 예약조회] → 본인 인증 → 예약 내역 → [취소] 클릭
+                </div>
+            </div>
+            <div class="faqArea">
+                <a href="" class="faqTitle">
+                    <h3 class="allItem" data-group="view">메덩골정원의 운영 시간은 어떻게 되나요?</h3>
+                    <img src="img/icon_bottom_arrow.svg" alt="열기">
+                </a>
+                <div class="panel">메덩골정원은 매주 화요일부터 일요일, 오전 10시부터 오후 6시까지 운영되며, 마지막 입장 시간은 오후 4시 30분 입니다. 자세한 사항은 관람안내 페이지를 참고하시기 바랍니다.</div>
+            </div>
+            <div class="faqArea">
+                <a href="" class="faqTitle">
+                    <h3 class="allItem" data-group="view">한국정원 관람 시간은 어느 정도 소요되나요?</h3>
+                    <img src="img/icon_bottom_arrow.svg" alt="열기">
+                </a>
+                <div class="panel">여유롭게 둘러보실 경우 3-4시간, 빠르게 관람하실 경우 약 1시간 30분 정도 소요됩니다.</div>
+            </div>
+            <div class="faqArea">
+                <a href="" class="faqTitle">
+                    <h3 class="allItem" data-group="view">메덩골정원에서 촬영이 가능하나요?</h3>
+                    <img src="img/icon_bottom_arrow.svg" alt="열기">
+                </a>
+                <div class="panel">개인적인 목적의 사진 촬영은 가능하나, 상업적 촬영은 엄격히 금지되어 있으며, 적발 시 관람이 제한될 수 있습니다. 드론 촬영 또한 엄격히 금지되어 있으니, 이 점 양해 부탁드립니다.</div>
+            </div>
+            <div class="faqArea">
+                <a href="" class="faqTitle">
+                    <h3 class="allItem" data-group="view">하루 관람 가능 인원은 몇 명인가요?</h3>
+                    <img src="img/icon_bottom_arrow.svg" alt="열기">
+                </a>
+                <div class="panel">운영 정책상 구체적인 관람 인원은 비공개입니다. 다만 고즈넉한 관람을 위해 동시간대 입장 인원을 엄격히 제한하고 있습니다.</div>
+            </div>
+            <div class="faqArea">
+                <a href="" class="faqTitle">
+                    <h3 class="allItem" data-group="view">단체 관람이 가능한가요?</h3>
+                    <img src="img/icon_bottom_arrow.svg" alt="열기">
+                </a>
+                <div class="panel">학교·회사 등 단체 관람을 원하실 경우 이메일(info.medongaule@mdale.co.kr)로 별도 문의해 주세요.</div>
+            </div>
+            <div class="faqArea">
+                <a href="" class="faqTitle">
+                    <h3 class="allItem" data-group="view">도슨트 프로그램은 어떻게 참여하나요?</h3>
+                    <img src="img/icon_bottom_arrow.svg" alt="열기">
+                </a>
+                <div class="panel">사전 신청 없이 각 구역 도슨트 시작 장소로 오시면 됩니다. 정시 시작이며, 이동 시간이 소요되니 여유 있게 이동해 주세요. <br>
+                    <br>
+                    도슨트 프로그램 시간표는 다음과 같습니다.<br>
+                    <br>
+                    11시 민초들의 삶<br>
+                    13시 선비들의 풍류<br>
+                    15시 한국인의 정신<br>
+                    16시 위버하우스
+                </div>
+            </div>
+            <div class="faqArea">
+                <a href="" class="faqTitle">
+                    <h3 class="allItem" data-group="view">휠체어나 유모차가 들어갈 수 있나요?</h3>
+                    <img src="img/icon_bottom_arrow.svg" alt="열기">
+                </a>
+                <div class="panel">이용 가능합니다. 다만 일부 구간은 진입이 제한될 수 있으니 필요시 사전에 문의해 주세요.</div>
+            </div>
+            <div class="faqArea">
+                <a href="" class="faqTitle">
+                    <h3 class="allItem" data-group="view">반려동물도 같이 입장이 가능한가요?</h3>
+                    <img src="img/icon_bottom_arrow.svg" alt="열기">
+                </a>
+                <div class="panel">반려동물의 출입은 펫 캐리어 사용 여부와 관계없이 제한됩니다. 단, 안내견은 동반하실 수 있습니다.</div>
+            </div>
+            <div class="faqArea">
+                <a href="" class="faqTitle">
+                    <h3 class="allItem" data-group="view">재입장이 가능한가요?</h3>
+                    <img src="img/icon_bottom_arrow.svg" alt="열기">
+                </a>
+                <div class="panel">퇴장하신 후에는 재입장이 불가하며, 티켓은 예매하신 날짜에만 사용하실 수 있습니다.</div>
+            </div>
+        </div>
+        <div class="pageNav">
+            <a href="#" class=".prevBtn start"><span><img src="img/icon_page_start.svg" alt="첫 페이지로 이동"></span></a>
+            <a href="#" class=".prevBtn prev"><span><img src="img/icon_page_prev.svg" alt="이전 페이지로 이동"></span></a>
+            <a href="#" class="pageNum active" data-page="1"><span>1</span></a>
+            <a href="#" class="pageNum" data-page="2"><span>2</span></a>
+            <a href="#" class=".nextBtn next"><span><img src="img/icon_page_next.svg" alt="다음 페이지로 이동"></span></a>
+            <a href="#" class=".nextBtn last"><span><img src="img/icon_page_last.svg" alt="끝 페이지로 이동"></span></a>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+        <div class="inner01">
+            <div class="footerMain">
+                <a href="" class="btn reser"><span>예약하기</span></a>
+                <figure>
+                    <img src="img/footer-float-01.png" class="defaultImg" alt="">
+                    <img src="img/footer-float-02.png" class="hoverImg" alt="">
+                </figure>
+                <div class="mainText">
+                    <img src="img/img_logo_w.svg" class="footerLogo" alt="">
+                </div>
+            </div>
+            <div class="ftContact">
+                <div class="footerTop">
+                    <ul class="footerNav">
+                        <li><a href="../introduce/about.html">소개</a></li>
+                        <li><a href="../garden/hanguk-garden.html">정원</a></li>
+                        <li><a href="../construct/seongok-seowon.html">건축물</a></li>
+                        <li><a href="../reservation/auth.html">예매</a></li>
+                        <li><a href="../board/notice.html">새소식</a></li>
+                        <li><a href="visitor-guide.html">이용안내</a></li>
+                    </ul>
+                    <a href="https://www.instagram.com/medongaule/" target="_blank" class="sns"><span>인스타그램</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="m16 8.4l-8.9 8.9q-.275.275-.7.275t-.7-.275t-.275-.7t.275-.7L14.6 7H7q-.425 0-.712-.288T6 6t.288-.712T7 5h10q.425 0 .713.288T18 6v10q0 .425-.288.713T17 17t-.712-.288T16 16z" />
+                        </svg></a>
+                </div>
+                <div>
+                    <ul class="leftTop">
+                        <li>사업자명 : 유한회사 엠데일</li>
+                        <li>대표자명 : 류재용</li>
+                        <li>사업자주소 : 경기도 양평군 양동면 메덩골길 43</li>
+                        <li>사업자등록번호 : 687-88-02161</li>
+                        <li>통신판매번호 : 제2025-경기양평-0709호</li>
+                        <li>유선번호 :<a href="tel:0317711700"> 031-771-1700</a></li>
+                    </ul>
+                    <ul class="rightTop">
+                        <li><a href="../terms-of-service.html">서비스 이용약관</a></li>
+                        <li><a href="../privacy-policy.html">개인정보처리방침</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <span class="leftBottom">© 2024 Médongaule. All Rights Reserved.</span>
+                    <span class="rightBottom">
+                        <p class="jt-typo--17">Weather and air quality data from KMA and Korea Environment
+                            Corporation.</p>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/common.js"></script>
+    <script src="js/faq.js"></script>
+  </body>
+</html>
